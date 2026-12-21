@@ -1,0 +1,22 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Private environment variables
+.env
+.env.*
+!.env.example
+
+# Testing cache
+.pytest_cache/
+
+# ChromaDB generated data
+chroma_data/
+
+# Log files
+*.log
+
+storage/chroma/

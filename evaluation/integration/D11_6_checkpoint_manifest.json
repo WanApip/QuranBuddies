@@ -1,0 +1,99 @@
+{
+  "checkpoint": "D11.6",
+  "created_at": "2026-12-16T03:05:22.750790+08:00",
+  "policy_version": "B2-v1",
+  "evaluation_type": "development_integration",
+  "formal_research_evaluation": false,
+  "independent_religious_approval": false,
+  "production_release_approved": false,
+  "previous_regression_tests_passed": 321,
+  "previous_contextual_integration_tests_passed": 17,
+  "previous_live_isolation_checks_passed": 10,
+  "files": [
+    {
+      "path": "ai_engine/emotion_classifier.py",
+      "size_bytes": 7705,
+      "sha256": "cb5642a8112701fe792e367c330fcab285af7836960d56f90feebbdf6caa3a28"
+    },
+    {
+      "path": "ai_engine/emotion_metadata.py",
+      "size_bytes": 6184,
+      "sha256": "29f57fc720c967640c35995dfc6b69c96699949f50375368a7c0286955160d58"
+    },
+    {
+      "path": "ai_engine/emotion_context.py",
+      "size_bytes": 7382,
+      "sha256": "21c6ee80c09417a3356c92c167fa54dc15a12f441c43186c12ec022767c46bbc"
+    },
+    {
+      "path": "ai_engine/production_rag.py",
+      "size_bytes": 18337,
+      "sha256": "4ab37a7a08ff36f266adf34f96e609a2650ad98d9fccabfbc81a8b02e4d7df05"
+    },
+    {
+      "path": "ai_engine/prompt_builder.py",
+      "size_bytes": 6649,
+      "sha256": "d0dd2cf6b8b41871f551e1194fbf859e7255aa3ce0b0c6954be17414fdba3da7"
+    },
+    {
+      "path": "ai_engine/chroma_knowledge_retriever.py",
+      "size_bytes": 8923,
+      "sha256": "5d53ad31e55fda50b0867d471150e0c66c3b4087c42ee327b272988e3dac50a4"
+    },
+    {
+      "path": "tests/test_emotion_classifier.py",
+      "size_bytes": 3169,
+      "sha256": "b96fb7b872e095ad04b90e7649f5851fe13581e55cc1b301002a5b43ef887356"
+    },
+    {
+      "path": "tests/test_emotion_context.py",
+      "size_bytes": 5604,
+      "sha256": "12ca67ab4cc811ed2c1922eed1e44a9481d7b5385988a883089b8eef22f52429"
+    },
+    {
+      "path": "tests/test_contextual_rag_integration.py",
+      "size_bytes": 6452,
+      "sha256": "13fe4a75ce2dab2e8ca2611f65df23524c317a247b3a1dc12595d8fb34d9de5e"
+    },
+    {
+      "path": "tests/test_emotion_rag_pipeline.py",
+      "size_bytes": 6856,
+      "sha256": "7199ef4338d45f85a00b7c6fd686a19d1da6f33f4bf430e3741cb3a2c315f95c"
+    },
+    {
+      "path": "tests/test_production_evidence_authorization.py",
+      "size_bytes": 6281,
+      "sha256": "5eff25b815c9a12f0856c63cebac90da164b7578e903f0a977decffbab431ece"
+    },
+    {
+      "path": "evaluation/integration/evaluate_contextual_retrieval.py",
+      "size_bytes": 15777,
+      "sha256": "20bafb5c06dd42177df0fd418b9c40f51cd562c1d0818b2052ad64cc09a04141"
+    },
+    {
+      "path": "evaluation/integration/emotion_baseline_B0.json",
+      "size_bytes": 981,
+      "sha256": "3a4029c1ef0345d92110d148fed8970c43249e7b1cd8da066145a350a7a39d1b"
+    },
+    {
+      "path": "evaluation/integration/emotion_comparison_B0_B1.json",
+      "size_bytes": 49590,
+      "sha256": "ab4267d107a243797eeedeb71df6d628cd4836431b49120440eac897a078ce6d"
+    },
+    {
+      "path": "evaluation/integration/emotion_comparison_B0_B1_B2.json",
+      "size_bytes": 119504,
+      "sha256": "aca512ac0d4f7d5d72040165417c2dfd25b1aaa2a47266c9d7dd8a39a4123000"
+    },
+    {
+      "path": "evaluation/integration/D11_Contextual_Production_Regression.txt",
+      "size_bytes": 69206,
+      "sha256": "f7948f55a96dd4c724e29865ef31245398873b2a05481005b626cf1d963aab44"
+    },
+    {
+      "path": "evaluation/integration/D11_B0_B1_B2_Comparison.txt",
+      "size_bytes": 18340,
+      "sha256": "d61d89057984c148097d5d2cdaf9b34f3208c5d340662a5a1b6858305eff2841"
+    }
+  ]
+}

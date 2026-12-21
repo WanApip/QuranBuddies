@@ -1,0 +1,172 @@
+{
+  "checkpoint": "D12.10F.3D.7",
+  "created_at": "2026-12-16T16:22:20.205142+00:00",
+  "development_ai_engine_complete": true,
+  "development_chat_api_complete": false,
+  "frontend_development_integration_complete": false,
+  "formal_research_evaluation_complete": false,
+  "independent_religious_review": false,
+  "production_approved": false,
+  "files": [
+    {
+      "path": "ai_engine/development_emotion_retriever.py",
+      "size_bytes": 4077,
+      "sha256": "d7a84d1b531d7a1290f0e8e0b52d3581e5ffafe94a5d8451a12c2b3dd88fc4c2"
+    },
+    {
+      "path": "ai_engine/development_evidence_formatter.py",
+      "size_bytes": 4658,
+      "sha256": "2caf73a08af7d143df81ddf8534e155336be97d7686a3209609c4785381c83fb"
+    },
+    {
+      "path": "ai_engine/development_exact_response.py",
+      "size_bytes": 6692,
+      "sha256": "db33d44a7d85c63a7e8616928ad3cc82a4415339c122f4e60266ea0b8645b74d"
+    },
+    {
+      "path": "ai_engine/development_generator.py",
+      "size_bytes": 8870,
+      "sha256": "93dbb5f0d40aefd643dde48333e90738e033292101350bf30dfd6d70f183e963"
+    },
+    {
+      "path": "ai_engine/development_knowledge_retriever.py",
+      "size_bytes": 13480,
+      "sha256": "aea3a3d046c09017baf1dc198f89b8dcf96e86e70042fe78aed30f7054b8e505"
+    },
+    {
+      "path": "ai_engine/development_prompt_builder.py",
+      "size_bytes": 5152,
+      "sha256": "1b00f23bb83bbb167421295626de16b1cb877274acc240e3b11b10a11a0045f7"
+    },
+    {
+      "path": "ai_engine/development_rag.py",
+      "size_bytes": 19529,
+      "sha256": "836eeaaa46e99f3d5edf4b8b7fffd021da28a26a32f2d2c2377a655a191b733b"
+    },
+    {
+      "path": "ai_engine/development_rag_factory.py",
+      "size_bytes": 4454,
+      "sha256": "13403c396f4d01cfe5f6bb52e731f16657733652c33cc40f10a3951a6c92c6a6"
+    },
+    {
+      "path": "ai_engine/development_tajweed_evidence.py",
+      "size_bytes": 6248,
+      "sha256": "cb195864349c6096f0e66c52bcabb3879b8fd791ff8d6e2a7b6cc19899801f2d"
+    },
+    {
+      "path": "ai_engine/development_token_metrics.py",
+      "size_bytes": 1453,
+      "sha256": "24ec08fcaf5753d2ab223241d946de9182b681ade53fcfa98db47225e08ef3e4"
+    },
+    {
+      "path": "backend/development_config.py",
+      "size_bytes": 1155,
+      "sha256": "89c42a4669b06a7289e5a66685e3703721fcfd329ecbb46d02eba28ce7fa20d9"
+    },
+    {
+      "path": "backend/development_feelings_service.py",
+      "size_bytes": 8257,
+      "sha256": "e668c958041860f94852e075b665f6928accbbd877023462a2380418fc0f685b"
+    },
+    {
+      "path": "backend/development_routes.py",
+      "size_bytes": 7553,
+      "sha256": "cbe897abb671ad59583c11debbdadc98188d9fa402a4afc96840ea98e18d8ad7"
+    },
+    {
+      "path": "backend/development_story_service.py",
+      "size_bytes": 7045,
+      "sha256": "6964af9a2a807c7a31ee8a1524bfb942b7b5cfd08a7887206ee4132f5dd02efc"
+    },
+    {
+      "path": "backend/development_tajweed_service.py",
+      "size_bytes": 5349,
+      "sha256": "914ef8d255431d7a92aed34c50efe5ae289d3b94704680ce1fec4b9a80bf6236"
+    },
+    {
+      "path": "backend/development_verse_service.py",
+      "size_bytes": 6264,
+      "sha256": "fd59fc8681f7df806658eca00c76910ff1f3255f11063b1cd68133b640a9e92e"
+    },
+    {
+      "path": "evaluation/integration/D12_10F_Development_AI_Full_Regression.txt",
+      "size_bytes": 2802,
+      "sha256": "91e22df3cc4d7e202bd4f9922622115490d265c12f5796f1ff722e81299169e5"
+    },
+    {
+      "path": "evaluation/integration/D12_10F_Development_AI_Isolation.txt",
+      "size_bytes": 2218,
+      "sha256": "846692bff70b2b1b2ee99ad4a28c7867c8e27d9775d56812a46728c6d6ca4c2c"
+    },
+    {
+      "path": "evaluation/integration/D12_10F_Development_AI_Regression.txt",
+      "size_bytes": 5966,
+      "sha256": "61d3d9a33e3947f778dac91641d3b743f850c51d44e36b1082b73eeca2a5304d"
+    },
+    {
+      "path": "evaluation/integration/D12_10F_Development_AI_Summary.json",
+      "size_bytes": 3196,
+      "sha256": "4a64e1cbfcd6f178d90cd872dc970a7b28bbe81e95b82e7c1ba0dbf833b6059c"
+    },
+    {
+      "path": "evaluation/integration/D12_10F_L14_Retest_20261217_001822.json",
+      "size_bytes": 3513,
+      "sha256": "5c17ce72d1e1f247b5485b8703224423816a37dc89356311cfb4ff0972e13aff"
+    },
+    {
+      "path": "evaluation/integration/D12_10F_Live_DeepSeek_20261217_000905.json",
+      "size_bytes": 41973,
+      "sha256": "560a6dd2ba4a59b9cc5748391d2d87c8d258ae36438d9c88b12dd91070a72f93"
+    },
+    {
+      "path": "evaluation/integration/evaluate_l14_retest.py",
+      "size_bytes": 7989,
+      "sha256": "4bb366d3fb24c7f560b27a8d73855aebcfdac65a4b9cd4137e25515f18a06027"
+    },
+    {
+      "path": "evaluation/integration/evaluate_live_development_rag.py",
+      "size_bytes": 15446,
+      "sha256": "a855d100a44a9f868bf0c1ed69cbb0c1e5b338217e089f819b5e5ef21b2cc74f"
+    },
+    {
+      "path": "evaluation/integration/test_development_emotion_pipeline.py",
+      "size_bytes": 8330,
+      "sha256": "ea8449b5a72ab0fe4eca404407af1ec6670cb8b899cde9ddc2293d28016bf3ca"
+    },
+    {
+      "path": "evaluation/integration/test_development_exact_response.py",
+      "size_bytes": 8685,
+      "sha256": "3daa252a2ad8d65103c5a64525804498b9c5328539258a00f7c134a2788a4dac"
+    },
+    {
+      "path": "evaluation/integration/test_development_generator.py",
+      "size_bytes": 12827,
+      "sha256": "9bc3307433bc4f378dff4de1ccdbdc43864808fbecebf1d435b2005cd4d7d127"
+    },
+    {
+      "path": "evaluation/integration/test_development_prompt.py",
+      "size_bytes": 10102,
+      "sha256": "7a4f70e112d6c35a22d97782d0425b94d83314f68fca5528a52724fe3d7d30f8"
+    },
+    {
+      "path": "evaluation/integration/test_development_rag.py",
+      "size_bytes": 11160,
+      "sha256": "b6387c113171f2b575c85206be0f5ba63ac55aaecb3d289583c798221bae90ab"
+    },
+    {
+      "path": "evaluation/integration/test_development_rag_factory.py",
+      "size_bytes": 7943,
+      "sha256": "2aee28bca2e76e8e2eb62619d6adc7c42b9cc84a9b192ea24cfe5a08ca5f39d7"
+    },
+    {
+      "path": "evaluation/integration/test_development_retrieval.py",
+      "size_bytes": 8639,
+      "sha256": "2dd8e7b8f06d0162bea287443126476b2107e2689041cc93bf0751be93fd1540"
+    },
+    {
+      "path": "evaluation/integration/test_development_tajweed_evidence.py",
+      "size_bytes": 8321,
+      "sha256": "ff37b0a6fb26ff033cd0b02567baad4d8078868a84ebc983f4b1f1bce919ee16"
+    }
+  ]
+}

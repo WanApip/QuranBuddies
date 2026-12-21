@@ -1,0 +1,38 @@
+﻿{
+    "baseline_id": "B0",
+    "description": "E5 retrieval before emotion metadata filtering",
+    "evaluation_type": "integration_smoke_test",
+    "embedding_model": "intfloat/multilingual-e5-small",
+    "embedding_dimension": 384,
+    "knowledge_records": 84,
+    "staging_records": 1776,
+    "verified_records": 0,
+    "structural_retrieval": {
+        "passed": 12,
+        "total": 12
+    },
+    "rank_one_topic_alignment": {
+        "matched": 8,
+        "total": 12
+    },
+    "emotion_rank_one_alignment": {
+        "matched": 4,
+        "total": 8
+    },
+    "emotion_top_three_label_hit": {
+        "matched": 7,
+        "total": 8
+    },
+    "quran_retrieval_tests": {
+        "passed": 4,
+        "total": 4
+    },
+    "production_isolation_tests": {
+        "passed": 9,
+        "total": 9
+    },
+    "original_embeddings_preserved": 1692,
+    "original_embedding_mismatches": 0,
+    "emotion_metadata_filtering": false,
+    "formal_research_evaluation": false
+}

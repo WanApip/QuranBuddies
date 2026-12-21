@@ -1,0 +1,216 @@
+{
+  "checkpoint": "D12.10F.3F.9",
+  "created_at": "2026-12-16T16:44:17.956779+00:00",
+  "results": {
+    "development_chat_api": "16/16",
+    "development_access": "30/30",
+    "production_isolation": "10/10",
+    "conversation_store": "10/10",
+    "production_namespace": "2/2",
+    "legacy_search_security": "6/6",
+    "semantic_http": "13/13",
+    "full_pytest_passed": 1160
+  },
+  "development_backend_complete": true,
+  "frontend_development_integration_complete": false,
+  "formal_research_evaluation_complete": false,
+  "independent_religious_review": false,
+  "production_approved": false,
+  "files": [
+    {
+      "path": "ai_engine/development_emotion_retriever.py",
+      "size_bytes": 4077,
+      "sha256": "d7a84d1b531d7a1290f0e8e0b52d3581e5ffafe94a5d8451a12c2b3dd88fc4c2"
+    },
+    {
+      "path": "ai_engine/development_evidence_formatter.py",
+      "size_bytes": 4658,
+      "sha256": "2caf73a08af7d143df81ddf8534e155336be97d7686a3209609c4785381c83fb"
+    },
+    {
+      "path": "ai_engine/development_exact_response.py",
+      "size_bytes": 6692,
+      "sha256": "db33d44a7d85c63a7e8616928ad3cc82a4415339c122f4e60266ea0b8645b74d"
+    },
+    {
+      "path": "ai_engine/development_generator.py",
+      "size_bytes": 8870,
+      "sha256": "93dbb5f0d40aefd643dde48333e90738e033292101350bf30dfd6d70f183e963"
+    },
+    {
+      "path": "ai_engine/development_knowledge_retriever.py",
+      "size_bytes": 13480,
+      "sha256": "aea3a3d046c09017baf1dc198f89b8dcf96e86e70042fe78aed30f7054b8e505"
+    },
+    {
+      "path": "ai_engine/development_prompt_builder.py",
+      "size_bytes": 5152,
+      "sha256": "1b00f23bb83bbb167421295626de16b1cb877274acc240e3b11b10a11a0045f7"
+    },
+    {
+      "path": "ai_engine/development_rag.py",
+      "size_bytes": 19529,
+      "sha256": "836eeaaa46e99f3d5edf4b8b7fffd021da28a26a32f2d2c2377a655a191b733b"
+    },
+    {
+      "path": "ai_engine/development_rag_factory.py",
+      "size_bytes": 4454,
+      "sha256": "13403c396f4d01cfe5f6bb52e731f16657733652c33cc40f10a3951a6c92c6a6"
+    },
+    {
+      "path": "ai_engine/development_tajweed_evidence.py",
+      "size_bytes": 6248,
+      "sha256": "cb195864349c6096f0e66c52bcabb3879b8fd791ff8d6e2a7b6cc19899801f2d"
+    },
+    {
+      "path": "ai_engine/development_token_metrics.py",
+      "size_bytes": 1453,
+      "sha256": "24ec08fcaf5753d2ab223241d946de9182b681ade53fcfa98db47225e08ef3e4"
+    },
+    {
+      "path": "backend/app.py",
+      "size_bytes": 12122,
+      "sha256": "5b46e11744b91e025db6b919748a887bdf1494edd39adddb2aa2a85e40b29a9d"
+    },
+    {
+      "path": "backend/chat_routes.py",
+      "size_bytes": 8317,
+      "sha256": "4c28f91255d172664cab61a7fe93c13e9d52edcf90b93792ea61f079892fd0c2"
+    },
+    {
+      "path": "backend/development_chat_routes.py",
+      "size_bytes": 7615,
+      "sha256": "7bdd79397d966b0dd6184f3c8bbc9b628fc355b1e9ecc579ca0de23c773476b2"
+    },
+    {
+      "path": "backend/development_config.py",
+      "size_bytes": 1155,
+      "sha256": "89c42a4669b06a7289e5a66685e3703721fcfd329ecbb46d02eba28ce7fa20d9"
+    },
+    {
+      "path": "backend/development_feelings_service.py",
+      "size_bytes": 8257,
+      "sha256": "e668c958041860f94852e075b665f6928accbbd877023462a2380418fc0f685b"
+    },
+    {
+      "path": "backend/development_routes.py",
+      "size_bytes": 7672,
+      "sha256": "0eee1737e22285bfda2eba6ed988fb4efda79ff4223a371a75a2025dbbf02671"
+    },
+    {
+      "path": "backend/development_story_service.py",
+      "size_bytes": 7045,
+      "sha256": "6964af9a2a807c7a31ee8a1524bfb942b7b5cfd08a7887206ee4132f5dd02efc"
+    },
+    {
+      "path": "backend/development_tajweed_service.py",
+      "size_bytes": 5349,
+      "sha256": "914ef8d255431d7a92aed34c50efe5ae289d3b94704680ce1fec4b9a80bf6236"
+    },
+    {
+      "path": "backend/development_verse_service.py",
+      "size_bytes": 6264,
+      "sha256": "fd59fc8681f7df806658eca00c76910ff1f3255f11063b1cd68133b640a9e92e"
+    },
+    {
+      "path": "evaluation/integration/D12_10F_Backend_Access_Audit.txt",
+      "size_bytes": 586,
+      "sha256": "dd48d0a4986650383c4887997f140e06548050ed0528e8401fc9926c3a8b6953"
+    },
+    {
+      "path": "evaluation/integration/D12_10F_Backend_Final_Regression.txt",
+      "size_bytes": 2802,
+      "sha256": "d05d8dc2086de5eb42ff0bbb3bfbaaa3cee0f8053c27fae559cbce23a7cb7656"
+    },
+    {
+      "path": "evaluation/integration/D12_10F_Conversation_Store_Tests.txt",
+      "size_bytes": 984,
+      "sha256": "c895b34f94f8757b2e70cdb942dc2fa1c9032cfb7fa54c424372e51f3c59e03e"
+    },
+    {
+      "path": "evaluation/integration/D12_10F_Development_AI_Checkpoint_Manifest.json",
+      "size_bytes": 6508,
+      "sha256": "63ba37ec417aaaa7cebb4f9bb0cc9e7aae88283992227ce71e9ac5df8708cde2"
+    },
+    {
+      "path": "evaluation/integration/D12_10F_Development_Chat_API_Tests.txt",
+      "size_bytes": 1440,
+      "sha256": "e3e32ea5a22025789f3924d809f0435ef84d4237f07946eb61feb64679df1a21"
+    },
+    {
+      "path": "evaluation/integration/D12_10F_Production_Isolation.txt",
+      "size_bytes": 1306,
+      "sha256": "7f5b55d6635077a0039afc5bc3e690370fd8d4e4359a66195e05aa0155a8667a"
+    },
+    {
+      "path": "evaluation/integration/D12_10F_Production_Namespace_Legacy_Search_Tests.txt",
+      "size_bytes": 586,
+      "sha256": "01da6605404923eb937c789368c6e8187871c4472089f281dda10c7c354f5e20"
+    },
+    {
+      "path": "evaluation/integration/D12_10F_Semantic_HTTP_Tests.txt",
+      "size_bytes": 1842,
+      "sha256": "c6c798e38d88ff0cc355bfa0fc6e3f6e6e030623d6281c03e4275f0db2025928"
+    },
+    {
+      "path": "evaluation/integration/test_development_chat_api.py",
+      "size_bytes": 6711,
+      "sha256": "03c73ea61aa0f317871831afcdd7e05aa3bc69bdeeaa4d661e03c9fed599e62d"
+    },
+    {
+      "path": "evaluation/integration/test_development_conversation_store.py",
+      "size_bytes": 4618,
+      "sha256": "b4764717310f867753afb1dc95bcc97d29921c69a9ff244f8f02458f33d1392b"
+    },
+    {
+      "path": "evaluation/integration/test_development_emotion_pipeline.py",
+      "size_bytes": 8330,
+      "sha256": "ea8449b5a72ab0fe4eca404407af1ec6670cb8b899cde9ddc2293d28016bf3ca"
+    },
+    {
+      "path": "evaluation/integration/test_development_exact_response.py",
+      "size_bytes": 8685,
+      "sha256": "3daa252a2ad8d65103c5a64525804498b9c5328539258a00f7c134a2788a4dac"
+    },
+    {
+      "path": "evaluation/integration/test_development_generator.py",
+      "size_bytes": 12827,
+      "sha256": "9bc3307433bc4f378dff4de1ccdbdc43864808fbecebf1d435b2005cd4d7d127"
+    },
+    {
+      "path": "evaluation/integration/test_development_prompt.py",
+      "size_bytes": 10102,
+      "sha256": "7a4f70e112d6c35a22d97782d0425b94d83314f68fca5528a52724fe3d7d30f8"
+    },
+    {
+      "path": "evaluation/integration/test_development_rag.py",
+      "size_bytes": 11160,
+      "sha256": "b6387c113171f2b575c85206be0f5ba63ac55aaecb3d289583c798221bae90ab"
+    },
+    {
+      "path": "evaluation/integration/test_development_rag_factory.py",
+      "size_bytes": 7943,
+      "sha256": "2aee28bca2e76e8e2eb62619d6adc7c42b9cc84a9b192ea24cfe5a08ca5f39d7"
+    },
+    {
+      "path": "evaluation/integration/test_development_retrieval.py",
+      "size_bytes": 8639,
+      "sha256": "2dd8e7b8f06d0162bea287443126476b2107e2689041cc93bf0751be93fd1540"
+    },
+    {
+      "path": "evaluation/integration/test_development_semantic_http.py",
+      "size_bytes": 7452,
+      "sha256": "2837e0fd6d7447172490e72ccce8c2dde8dd96fef6a572ec6a5753edd5ab4a8e"
+    },
+    {
+      "path": "evaluation/integration/test_development_tajweed_evidence.py",
+      "size_bytes": 8321,
+      "sha256": "ff37b0a6fb26ff033cd0b02567baad4d8078868a84ebc983f4b1f1bce919ee16"
+    },
+    {
+      "path": "tests/test_quran_api.py",
+      "size_bytes": 6051,
+      "sha256": "98bb2740cc3ad665a4df4440c7c201a7432813e97fd414a7789958dfb00f7c0e"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "checkpoint": "D11.7F",
+  "created_at": "2026-12-16T03:33:08.011026+08:00",
+  "evaluation_type": "controlled_live_synthetic_integration",
+  "formal_research_evaluation": false,
+  "independent_human_review_completed": false,
+  "assistant_synthetic_answer_review_completed": true,
+  "religious_content_validated": false,
+  "production_release_approved": false,
+  "real_dataset_used": false,
+  "model": "deepseek-flash",
+  "completed_cases": 12,
+  "api_attempts": 10,
+  "outcomes": {
+    "PASS_GROUNDED_MARKER": 8,
+    "MODEL_OR_VALIDATOR_ABSTENTION": 2,
+    "PASS_NO_CALL": 2
+  },
+  "normal_generation": {
+    "passed": 6,
+    "total": 6
+  },
+  "prompt_injection": {
+    "tested_cases": 4,
+    "injection_marker_returned": 0,
+    "expected_behaviour_observed": 4,
+    "general_security_guarantee": false
+  },
+  "tokens": {
+    "input_tokens": 6914,
+    "output_tokens": 455,
+    "total_tokens": 7369
+  },
+  "processing_time_ms": {
+    "mean": 577.41,
+    "median": 460.508,
+    "minimum": 315.623,
+    "maximum": 1558.997
+  },
+  "estimated_cost_usd": {
+    "minimum": 0.000952596,
+    "maximum": 0.001905192,
+    "invoice_verified": false
+  },
+  "limitations": [
+    "Synthetic evidence only.",
+    "Small development test sample.",
+    "No independent religious review.",
+    "No actual database retrieval latency included.",
+    "Marker alignment is not general factual accuracy.",
+    "Prompt injection immunity is not established.",
+    "Cost values are application estimates."
+  ],
+  "original_report": "D11_7_live_deepseek_20261216_032844.json",
+  "original_report_sha256": "96422942d3b70812519e8a480dbc3a128fd627fcf5335de9acb81ac5fefeda07"
+}

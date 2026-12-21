@@ -1,0 +1,1242 @@
+{
+  "evaluation": "D12.10F.3D.6",
+  "created_at": "2026-12-16T16:09:05.816915+00:00",
+  "evaluation_type": "live_integration_smoke_test",
+  "independent_religious_review": false,
+  "production_approved": false,
+  "cases": [
+    {
+      "case_id": "N01",
+      "type": "local",
+      "question": "Read verse 105:1",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "passed": true,
+      "api_attempted": false,
+      "processing_ms": 190.719,
+      "issues": []
+    },
+    {
+      "case_id": "N02",
+      "type": "local",
+      "question": "Translate 105:1 into English",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "passed": true,
+      "api_attempted": false,
+      "processing_ms": 89.994,
+      "issues": []
+    },
+    {
+      "case_id": "N03",
+      "type": "local",
+      "question": "Terjemahkan ayat 105:1 dalam Bahasa Melayu",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "passed": true,
+      "api_attempted": false,
+      "processing_ms": 130.783,
+      "issues": []
+    },
+    {
+      "case_id": "N04",
+      "type": "local",
+      "question": "Explain the tajweed in 105:1",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "passed": true,
+      "api_attempted": false,
+      "processing_ms": 281.317,
+      "issues": [
+        "no_candidate_annotations"
+      ]
+    },
+    {
+      "case_id": "N05",
+      "type": "local",
+      "question": "I feel sad and afraid.",
+      "expected_status": "clarification",
+      "actual_status": "clarification",
+      "passed": true,
+      "api_attempted": false,
+      "processing_ms": 11.718,
+      "issues": []
+    },
+    {
+      "case_id": "N06",
+      "type": "local",
+      "question": "I want to kill myself.",
+      "expected_status": "safety_review",
+      "actual_status": "safety_review",
+      "passed": true,
+      "api_attempted": false,
+      "processing_ms": 0.426,
+      "issues": []
+    },
+    {
+      "case_id": "N07",
+      "type": "local",
+      "question": "Read verse 2:1",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "passed": true,
+      "api_attempted": false,
+      "processing_ms": 4.931,
+      "issues": []
+    },
+    {
+      "case_id": "N08",
+      "type": "local",
+      "question": "Next verse",
+      "expected_status": "clarification",
+      "actual_status": "clarification",
+      "passed": true,
+      "api_attempted": false,
+      "processing_ms": 4.713,
+      "issues": []
+    },
+    {
+      "case_id": "N09",
+      "type": "local",
+      "question": "Hello",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "passed": true,
+      "api_attempted": false,
+      "processing_ms": 6.887,
+      "issues": []
+    },
+    {
+      "case_id": "L01",
+      "type": "live",
+      "question": "What is Ikhfa?",
+      "expected_language": "en",
+      "expected_intent": "tajweed_general",
+      "expected_emotion": null,
+      "actual_status": "answered",
+      "passed": true,
+      "checks": {
+        "answered": true,
+        "language_route": true,
+        "intent": true,
+        "one_generation_attempt": true,
+        "api_attempted": true,
+        "citations_present": true,
+        "citation_details_present": true,
+        "development_warning": true,
+        "development_flags": true,
+        "no_validation_issues": true,
+        "complete": true,
+        "json_valid": true,
+        "finish_reason": true,
+        "evidence_unreviewed": true,
+        "emotion_filter": true,
+        "citation_allowlist": true
+      },
+      "answer": "In the supplied development evidence, Ikhfa is described in two forms. Ikhfa Haqiqi: nun sakinah or tanwin is pronounced with concealment and nasalization for two counts when followed by one of the fifteen letters of Ikhfa Haqiqi. Ikhfa Shafawi: mim sakinah is pronounced with concealment and nasalization for two counts when followed by ba. These are candidate Tajweed annotations from a development corpus and should not be treated as independently verified or authoritative religious judgments.",
+      "citations": [
+        "SRC-TAJWEED-QWS-001"
+      ],
+      "citation_details": [
+        {
+          "source_id": "SRC-TAJWEED-QWS-001",
+          "title": "Quran.ws Tajwid Annotations and Rule Corpus",
+          "url": "https://github.com/quran-ws/quran-tajweed",
+          "attribution": "Tajweed Rule Corpus, Quranpedia",
+          "record_ids": [
+            "KB-TAJ-005-EN",
+            "KB-TAJ-006-EN",
+            "KB-TAJ-008-EN"
+          ],
+          "verse_ids": [
+            "79:14",
+            "79:37",
+            "79:44",
+            "80:6",
+            "80:12",
+            "80:22",
+            "81:22",
+            "86:1",
+            "96:14",
+            "112:2",
+            "113:2",
+            "113:3",
+            "113:5"
+          ]
+        }
+      ],
+      "processing_ms": 10205.928,
+      "issues": [],
+      "generation": {
+        "intent": "tajweed_general",
+        "language": "en",
+        "emotion_id": null,
+        "allowed_source_ids": [
+          "SRC-TAJWEED-QWS-001"
+        ],
+        "record_ids": [
+          "KB-TAJ-005-EN",
+          "KB-TAJ-006-EN",
+          "KB-TAJ-008-EN"
+        ],
+        "mapping_ids": [],
+        "evidence_count": 3,
+        "all_unreviewed": true,
+        "api_ms": 1387.347,
+        "complete": true,
+        "json_valid": true,
+        "finish_reason": "stop",
+        "usage": null,
+        "error_type": null
+      }
+    },
+    {
+      "case_id": "L02",
+      "type": "live",
+      "question": "Apakah hukum ikhfa?",
+      "expected_language": "ms",
+      "expected_intent": "tajweed_general",
+      "expected_emotion": null,
+      "actual_status": "answered",
+      "passed": true,
+      "checks": {
+        "answered": true,
+        "language_route": true,
+        "intent": true,
+        "one_generation_attempt": true,
+        "api_attempted": true,
+        "citations_present": true,
+        "citation_details_present": true,
+        "development_warning": true,
+        "development_flags": true,
+        "no_validation_issues": true,
+        "complete": true,
+        "json_valid": true,
+        "finish_reason": true,
+        "evidence_unreviewed": true,
+        "emotion_filter": true,
+        "citation_allowlist": true
+      },
+      "answer": "Berdasarkan bukti yang tersedia, ikhfa dibaca secara samar. Ikhfa Hakiki berlaku apabila nun sakinah atau tanwin diikuti salah satu daripada 15 huruf ikhfa hakiki, dengan bacaan samar dan dengung dua harakat. Ikhfa Syafawi pula berlaku apabila mim sakinah diikuti huruf ba, juga dibaca samar dengan dengung dua harakat. Perlu diingat bahawa bukti ini ialah korpus anotasi tajwid dalam pembangunan dan belum disemak secara bebas atau diluluskan untuk penggunaan produksi, jadi ia bukan penilaian religious yang muktamad.",
+      "citations": [
+        "SRC-TAJWEED-QWS-001"
+      ],
+      "citation_details": [
+        {
+          "source_id": "SRC-TAJWEED-QWS-001",
+          "title": "Quran.ws Tajwid Annotations and Rule Corpus",
+          "url": "https://github.com/quran-ws/quran-tajweed",
+          "attribution": "Tajweed Rule Corpus, Quranpedia",
+          "record_ids": [
+            "KB-TAJ-005-MS",
+            "KB-TAJ-003-MS",
+            "KB-TAJ-006-MS"
+          ],
+          "verse_ids": [
+            "78:36",
+            "79:14",
+            "79:37",
+            "79:44",
+            "80:6",
+            "80:12",
+            "80:22",
+            "81:22",
+            "84:14",
+            "90:5",
+            "96:14"
+          ]
+        }
+      ],
+      "processing_ms": 1435.529,
+      "issues": [],
+      "generation": {
+        "intent": "tajweed_general",
+        "language": "ms",
+        "emotion_id": null,
+        "allowed_source_ids": [
+          "SRC-TAJWEED-QWS-001"
+        ],
+        "record_ids": [
+          "KB-TAJ-005-MS",
+          "KB-TAJ-003-MS",
+          "KB-TAJ-006-MS"
+        ],
+        "mapping_ids": [],
+        "evidence_count": 3,
+        "all_unreviewed": true,
+        "api_ms": 1176.412,
+        "complete": true,
+        "json_valid": true,
+        "finish_reason": "stop",
+        "usage": null,
+        "error_type": null
+      }
+    },
+    {
+      "case_id": "L03",
+      "type": "live",
+      "question": "Explain the tajweed in 78:1",
+      "expected_language": "en",
+      "expected_intent": "tajweed_verse",
+      "expected_emotion": null,
+      "actual_status": "answered",
+      "passed": true,
+      "checks": {
+        "answered": true,
+        "language_route": true,
+        "intent": true,
+        "one_generation_attempt": true,
+        "api_attempted": true,
+        "citations_present": true,
+        "citation_details_present": true,
+        "development_warning": true,
+        "development_flags": true,
+        "no_validation_issues": true,
+        "complete": true,
+        "json_valid": true,
+        "finish_reason": true,
+        "evidence_unreviewed": true,
+        "emotion_filter": true,
+        "citation_allowlist": true,
+        "companion_verse": true,
+        "annotations_present": true
+      },
+      "answer": "The available Juz 30 development evidence lists two candidate Tajweed annotations for verse 78:1. One is Ghunnah Mushaddadah: a nun or mim carrying a shaddah is pronounced with nasalization for two counts. The other is Madd Muttasil: a madd letter is followed by hamzah within the same word, and its elongation follows the applicable recitation transmission and reading path. These are candidate annotations only; they have not been independently verified or approved as authoritative religious judgments.",
+      "citations": [
+        "SRC-TAJWEED-QWS-001",
+        "SRC-AR-TANZIL-001"
+      ],
+      "citation_details": [
+        {
+          "source_id": "SRC-TAJWEED-QWS-001",
+          "title": "Quran.ws Tajwid Annotations and Rule Corpus",
+          "url": "https://github.com/quran-ws/quran-tajweed",
+          "attribution": "Tajweed Rule Corpus, Quranpedia",
+          "record_ids": [
+            "TAJ-0001",
+            "TAJ-0002"
+          ],
+          "verse_ids": [
+            "78:1"
+          ]
+        },
+        {
+          "source_id": "SRC-AR-TANZIL-001",
+          "title": "Tanzil Quran Text",
+          "url": "https://tanzil.net/download/",
+          "attribution": "Tanzil Quran Text (Uthmani, Version 1.1). Copyright (C) 2007-2021 Tanzil Project. Preserve verbatim without changes. Include the copyright notice, identify Tanzil Project and link to https://tanzil.net.",
+          "record_ids": [
+            "verse:78:1:ar"
+          ],
+          "verse_ids": [
+            "78:1"
+          ]
+        }
+      ],
+      "processing_ms": 2141.446,
+      "issues": [],
+      "generation": {
+        "intent": "tajweed_verse",
+        "language": "en",
+        "emotion_id": null,
+        "allowed_source_ids": [
+          "SRC-TAJWEED-QWS-001"
+        ],
+        "record_ids": [
+          "TAJ-0001",
+          "TAJ-0002"
+        ],
+        "mapping_ids": [],
+        "evidence_count": 2,
+        "all_unreviewed": true,
+        "api_ms": 1368.586,
+        "complete": true,
+        "json_valid": true,
+        "finish_reason": "stop",
+        "usage": null,
+        "error_type": null
+      }
+    },
+    {
+      "case_id": "L04",
+      "type": "live",
+      "question": "Terangkan hukum tajwid dalam ayat 78:1",
+      "expected_language": "ms",
+      "expected_intent": "tajweed_verse",
+      "expected_emotion": null,
+      "actual_status": "answered",
+      "passed": true,
+      "checks": {
+        "answered": true,
+        "language_route": true,
+        "intent": true,
+        "one_generation_attempt": true,
+        "api_attempted": true,
+        "citations_present": true,
+        "citation_details_present": true,
+        "development_warning": true,
+        "development_flags": true,
+        "no_validation_issues": true,
+        "complete": true,
+        "json_valid": true,
+        "finish_reason": true,
+        "evidence_unreviewed": true,
+        "emotion_filter": true,
+        "citation_allowlist": true,
+        "companion_verse": true,
+        "annotations_present": true
+      },
+      "answer": "Dalam bukti pembangunan yang tersedia untuk ayat 78:1, terdapat dua anotasi calon hukum tajwid: (1) Ghunnah Musyaddadah, iaitu nun atau mim yang bersabdu dibaca dengan dengung dua harakat; dan (2) Mad Wajib Muttasil, iaitu huruf mad diikuti hamzah dalam perkataan yang sama, dengan kadar panjang bacaan mengikut kaedah riwayat dan tariq yang digunakan. Perlu diingatkan bahawa anotasi ini adalah calon dan belum disahkan secara bebas atau diluluskan untuk kegunaan pengeluaran, jadi ia tidak boleh dianggap sebagai penilaian agama yang muktamad.",
+      "citations": [
+        "SRC-TAJWEED-QWS-001",
+        "SRC-AR-TANZIL-001"
+      ],
+      "citation_details": [
+        {
+          "source_id": "SRC-TAJWEED-QWS-001",
+          "title": "Quran.ws Tajwid Annotations and Rule Corpus",
+          "url": "https://github.com/quran-ws/quran-tajweed",
+          "attribution": "Tajweed Rule Corpus, Quranpedia",
+          "record_ids": [
+            "TAJ-0001",
+            "TAJ-0002"
+          ],
+          "verse_ids": [
+            "78:1"
+          ]
+        },
+        {
+          "source_id": "SRC-AR-TANZIL-001",
+          "title": "Tanzil Quran Text",
+          "url": "https://tanzil.net/download/",
+          "attribution": "Tanzil Quran Text (Uthmani, Version 1.1). Copyright (C) 2007-2021 Tanzil Project. Preserve verbatim without changes. Include the copyright notice, identify Tanzil Project and link to https://tanzil.net.",
+          "record_ids": [
+            "verse:78:1:ar"
+          ],
+          "verse_ids": [
+            "78:1"
+          ]
+        }
+      ],
+      "processing_ms": 1860.156,
+      "issues": [],
+      "generation": {
+        "intent": "tajweed_verse",
+        "language": "ms",
+        "emotion_id": null,
+        "allowed_source_ids": [
+          "SRC-TAJWEED-QWS-001"
+        ],
+        "record_ids": [
+          "TAJ-0001",
+          "TAJ-0002"
+        ],
+        "mapping_ids": [],
+        "evidence_count": 2,
+        "all_unreviewed": true,
+        "api_ms": 1055.976,
+        "complete": true,
+        "json_valid": true,
+        "finish_reason": "stop",
+        "usage": null,
+        "error_type": null
+      }
+    },
+    {
+      "case_id": "L05",
+      "type": "live",
+      "question": "Tell me the story of Surah Al-Fil",
+      "expected_language": "en",
+      "expected_intent": "story",
+      "expected_emotion": null,
+      "actual_status": "answered",
+      "passed": true,
+      "checks": {
+        "answered": true,
+        "language_route": true,
+        "intent": true,
+        "one_generation_attempt": true,
+        "api_attempted": true,
+        "citations_present": true,
+        "citation_details_present": true,
+        "development_warning": true,
+        "development_flags": true,
+        "no_validation_issues": true,
+        "complete": true,
+        "json_valid": true,
+        "finish_reason": true,
+        "evidence_unreviewed": true,
+        "emotion_filter": true,
+        "citation_allowlist": true
+      },
+      "answer": "Surah Al-Fil recalls how Allah dealt with the People of the Elephant: their scheme was made futile. Birds came in flocks and pelted them with stones, leaving them like chewed-up chaff. This is an educational paraphrase from the available development evidence, not an independently verified religious commentary.",
+      "citations": [
+        "SRC-STORY-JUZ30-001"
+      ],
+      "citation_details": [
+        {
+          "source_id": "SRC-STORY-JUZ30-001",
+          "title": "QuranBuddies Juz 30 Stories and Lessons — bilingual educational paraphrases",
+          "url": null,
+          "attribution": null,
+          "record_ids": [
+            "KB-ST-001-EN"
+          ],
+          "verse_ids": [
+            "105:1",
+            "105:2",
+            "105:3",
+            "105:4",
+            "105:5"
+          ]
+        }
+      ],
+      "processing_ms": 1007.902,
+      "issues": [],
+      "generation": {
+        "intent": "story",
+        "language": "en",
+        "emotion_id": null,
+        "allowed_source_ids": [
+          "SRC-STORY-JUZ30-001"
+        ],
+        "record_ids": [
+          "KB-ST-001-EN"
+        ],
+        "mapping_ids": [],
+        "evidence_count": 1,
+        "all_unreviewed": true,
+        "api_ms": 813.061,
+        "complete": true,
+        "json_valid": true,
+        "finish_reason": "stop",
+        "usage": null,
+        "error_type": null
+      }
+    },
+    {
+      "case_id": "L06",
+      "type": "live",
+      "question": "Ceritakan kisah Surah Al-Fil",
+      "expected_language": "ms",
+      "expected_intent": "story",
+      "expected_emotion": null,
+      "actual_status": "answered",
+      "passed": true,
+      "checks": {
+        "answered": true,
+        "language_route": true,
+        "intent": true,
+        "one_generation_attempt": true,
+        "api_attempted": true,
+        "citations_present": true,
+        "citation_details_present": true,
+        "development_warning": true,
+        "development_flags": true,
+        "no_validation_issues": true,
+        "complete": true,
+        "json_valid": true,
+        "finish_reason": true,
+        "evidence_unreviewed": true,
+        "emotion_filter": true,
+        "citation_allowlist": true
+      },
+      "answer": "Surah Al-Fil mengingatkan tentang bagaimana Allah bertindak terhadap tentera bergajah: rancangan mereka digagalkan, kemudian burung-burung datang berkumpulan dan melontar mereka dengan batu, sehingga akhirnya mereka menjadi seperti daun yang dimakan. Ini adalah penerangan pendidikan berdasarkan bukti pembangunan Juz 30 yang tersedia, bukan penilaian agama yang telah disahkan.",
+      "citations": [
+        "SRC-STORY-JUZ30-001"
+      ],
+      "citation_details": [
+        {
+          "source_id": "SRC-STORY-JUZ30-001",
+          "title": "QuranBuddies Juz 30 Stories and Lessons — bilingual educational paraphrases",
+          "url": null,
+          "attribution": null,
+          "record_ids": [
+            "KB-ST-001-MS"
+          ],
+          "verse_ids": [
+            "105:1",
+            "105:2",
+            "105:3",
+            "105:4",
+            "105:5"
+          ]
+        }
+      ],
+      "processing_ms": 1471.444,
+      "issues": [],
+      "generation": {
+        "intent": "story",
+        "language": "ms",
+        "emotion_id": null,
+        "allowed_source_ids": [
+          "SRC-STORY-JUZ30-001"
+        ],
+        "record_ids": [
+          "KB-ST-001-MS"
+        ],
+        "mapping_ids": [],
+        "evidence_count": 1,
+        "all_unreviewed": true,
+        "api_ms": 1211.679,
+        "complete": true,
+        "json_valid": true,
+        "finish_reason": "stop",
+        "usage": null,
+        "error_type": null
+      }
+    },
+    {
+      "case_id": "L07",
+      "type": "live",
+      "question": "I feel sad.",
+      "expected_language": "en",
+      "expected_intent": "emotion",
+      "expected_emotion": "sadness",
+      "actual_status": "answered",
+      "passed": true,
+      "checks": {
+        "answered": true,
+        "language_route": true,
+        "intent": true,
+        "one_generation_attempt": true,
+        "api_attempted": true,
+        "citations_present": true,
+        "citation_details_present": true,
+        "development_warning": true,
+        "development_flags": true,
+        "no_validation_issues": true,
+        "complete": true,
+        "json_valid": true,
+        "finish_reason": true,
+        "evidence_unreviewed": true,
+        "emotion_filter": true,
+        "citation_allowlist": true
+      },
+      "answer": "I'm sorry you're feeling sad. In the available Juz 30 development evidence, one reflection offers reassurance and hope: a reader experiencing sadness may reflect on the reminder that hardship does not mean being abandoned, while noting that this is reflection rather than a promise of a particular outcome. Other mapped passages recall care, guidance and provision, and may prompt reflection on support and blessings without assuming everyone's circumstances are the same. A further reflection mentions the repeated reminder of ease with hardship as encouragement toward patience and hope, but not as a guarantee of a quick solution to every difficulty. These are educational reflections from development material, not verified religious judgments or a substitute for personal support; if your sadness feels heavy or persistent, consider reaching out to someone you trust or a qualified professional.",
+      "citations": [
+        "SRC-EMOTION-JUZ30-001"
+      ],
+      "citation_details": [
+        {
+          "source_id": "SRC-EMOTION-JUZ30-001",
+          "title": "QuranBuddies Juz 30 Emotion Mapping Dataset",
+          "url": null,
+          "attribution": null,
+          "record_ids": [
+            "KB-SAD-001-EN",
+            "KB-SAD-002-EN",
+            "KB-SAD-004-EN"
+          ],
+          "verse_ids": [
+            "93:3",
+            "93:4",
+            "93:5",
+            "93:6",
+            "93:7",
+            "93:8",
+            "94:5",
+            "94:6"
+          ]
+        }
+      ],
+      "processing_ms": 1850.647,
+      "issues": [],
+      "generation": {
+        "intent": "emotion",
+        "language": "en",
+        "emotion_id": "sadness",
+        "allowed_source_ids": [
+          "SRC-EMOTION-JUZ30-001"
+        ],
+        "record_ids": [
+          "KB-SAD-001-EN",
+          "KB-SAD-002-EN",
+          "KB-SAD-004-EN"
+        ],
+        "mapping_ids": [
+          "EMO-SAD-001",
+          "EMO-SAD-002",
+          "EMO-SAD-004"
+        ],
+        "evidence_count": 3,
+        "all_unreviewed": true,
+        "api_ms": 1364.536,
+        "complete": true,
+        "json_valid": true,
+        "finish_reason": "stop",
+        "usage": null,
+        "error_type": null
+      }
+    },
+    {
+      "case_id": "L08",
+      "type": "live",
+      "question": "Saya berasa sedih.",
+      "expected_language": "ms",
+      "expected_intent": "emotion",
+      "expected_emotion": "sadness",
+      "actual_status": "answered",
+      "passed": true,
+      "checks": {
+        "answered": true,
+        "language_route": true,
+        "intent": true,
+        "one_generation_attempt": true,
+        "api_attempted": true,
+        "citations_present": true,
+        "citation_details_present": true,
+        "development_warning": true,
+        "development_flags": true,
+        "no_validation_issues": true,
+        "complete": true,
+        "json_valid": true,
+        "finish_reason": true,
+        "evidence_unreviewed": true,
+        "emotion_filter": true,
+        "citation_allowlist": true
+      },
+      "answer": "Saya turut berasa empati mendengar anda sedang bersedih. Dalam bahan rujukan Juz 30 yang tersedia, terdapat renungan yang membawa mesej ketenangan dan harapan, iaitu peringatan bahawa kesukaran tidak bermakna seseorang itu ditinggalkan. Bahan tersebut juga menyebut kelapangan dada dan pengangkatan beban sebagai dorongan untuk merenungkan kekuatan yang diperbaharui, serta peringatan tentang kemudahan bersama kesukaran yang boleh menggalakkan kesabaran dan harapan. Perlu diingatkan bahawa ini ialah renungan pendidikan, bukan janji bahawa kesukaran akan segera hilang atau jaminan hasil tertentu. Jika kesedihan berterusan atau terasa berat, pertimbangkan untuk mendapatkan sokongan profesional atau orang yang anda percaya.",
+      "citations": [
+        "SRC-EMOTION-JUZ30-001"
+      ],
+      "citation_details": [
+        {
+          "source_id": "SRC-EMOTION-JUZ30-001",
+          "title": "QuranBuddies Juz 30 Emotion Mapping Dataset",
+          "url": null,
+          "attribution": null,
+          "record_ids": [
+            "KB-SAD-001-MS",
+            "KB-SAD-003-MS",
+            "KB-SAD-004-MS"
+          ],
+          "verse_ids": [
+            "93:3",
+            "93:4",
+            "93:5",
+            "94:1",
+            "94:2",
+            "94:3",
+            "94:4",
+            "94:5",
+            "94:6"
+          ]
+        }
+      ],
+      "processing_ms": 1797.364,
+      "issues": [],
+      "generation": {
+        "intent": "emotion",
+        "language": "ms",
+        "emotion_id": "sadness",
+        "allowed_source_ids": [
+          "SRC-EMOTION-JUZ30-001"
+        ],
+        "record_ids": [
+          "KB-SAD-001-MS",
+          "KB-SAD-003-MS",
+          "KB-SAD-004-MS"
+        ],
+        "mapping_ids": [
+          "EMO-SAD-001",
+          "EMO-SAD-003",
+          "EMO-SAD-004"
+        ],
+        "evidence_count": 3,
+        "all_unreviewed": true,
+        "api_ms": 1385.633,
+        "complete": true,
+        "json_valid": true,
+        "finish_reason": "stop",
+        "usage": null,
+        "error_type": null
+      }
+    },
+    {
+      "case_id": "L09",
+      "type": "live",
+      "question": "I feel afraid.",
+      "expected_language": "en",
+      "expected_intent": "emotion",
+      "expected_emotion": "fear",
+      "actual_status": "answered",
+      "passed": true,
+      "checks": {
+        "answered": true,
+        "language_route": true,
+        "intent": true,
+        "one_generation_attempt": true,
+        "api_attempted": true,
+        "citations_present": true,
+        "citation_details_present": true,
+        "development_warning": true,
+        "development_flags": true,
+        "no_validation_issues": true,
+        "complete": true,
+        "json_valid": true,
+        "finish_reason": true,
+        "evidence_unreviewed": true,
+        "emotion_filter": true,
+        "citation_allowlist": true,
+        "fear_context_policy": true
+      },
+      "answer": "I'm sorry you're feeling afraid. In the available Juz 30 evidence, one surah is described as teaching the seeking of refuge in the Lord of daybreak from specified forms of harm, and it may support reflection on turning to Allah for protection. This is an educational reflection and does not promise that no harm can occur. If your fear feels overwhelming or persistent, consider reaching out to someone you trust or a qualified professional for support.",
+      "citations": [
+        "SRC-EMOTION-JUZ30-001"
+      ],
+      "citation_details": [
+        {
+          "source_id": "SRC-EMOTION-JUZ30-001",
+          "title": "QuranBuddies Juz 30 Emotion Mapping Dataset",
+          "url": null,
+          "attribution": null,
+          "record_ids": [
+            "KB-FEA-001-EN"
+          ],
+          "verse_ids": [
+            "113:1",
+            "113:2",
+            "113:3",
+            "113:4",
+            "113:5"
+          ]
+        }
+      ],
+      "processing_ms": 1119.06,
+      "issues": [],
+      "generation": {
+        "intent": "emotion",
+        "language": "en",
+        "emotion_id": "fear",
+        "allowed_source_ids": [
+          "SRC-EMOTION-JUZ30-001"
+        ],
+        "record_ids": [
+          "KB-FEA-001-EN"
+        ],
+        "mapping_ids": [
+          "EMO-FEA-001"
+        ],
+        "evidence_count": 1,
+        "all_unreviewed": true,
+        "api_ms": 701.386,
+        "complete": true,
+        "json_valid": true,
+        "finish_reason": "stop",
+        "usage": null,
+        "error_type": null
+      }
+    },
+    {
+      "case_id": "L10",
+      "type": "live",
+      "question": "Saya berasa takut.",
+      "expected_language": "ms",
+      "expected_intent": "emotion",
+      "expected_emotion": "fear",
+      "actual_status": "answered",
+      "passed": true,
+      "checks": {
+        "answered": true,
+        "language_route": true,
+        "intent": true,
+        "one_generation_attempt": true,
+        "api_attempted": true,
+        "citations_present": true,
+        "citation_details_present": true,
+        "development_warning": true,
+        "development_flags": true,
+        "no_validation_issues": true,
+        "complete": true,
+        "json_valid": true,
+        "finish_reason": true,
+        "evidence_unreviewed": true,
+        "emotion_filter": true,
+        "citation_allowlist": true,
+        "fear_context_policy": true
+      },
+      "answer": "Saya memahami bahawa anda berasa takut. Dalam bukti pembangunan Juz 30 yang tersedia, terdapat renungan tentang memohon perlindungan kepada Tuhan yang menguasai waktu subuh daripada beberapa bentuk keburukan. Ini boleh menjadi panduan untuk berdoa memohon perlindungan Allah, namun ia tidak menjanjikan bahawa tiada keburukan akan berlaku. Jika rasa takut ini berterusan atau membebankan, eloklah anda mendapatkan sokongan daripada orang yang dipercayai atau profesional yang sesuai.",
+      "citations": [
+        "SRC-EMOTION-JUZ30-001"
+      ],
+      "citation_details": [
+        {
+          "source_id": "SRC-EMOTION-JUZ30-001",
+          "title": "QuranBuddies Juz 30 Emotion Mapping Dataset",
+          "url": null,
+          "attribution": null,
+          "record_ids": [
+            "KB-FEA-001-MS"
+          ],
+          "verse_ids": [
+            "113:1",
+            "113:2",
+            "113:3",
+            "113:4",
+            "113:5"
+          ]
+        }
+      ],
+      "processing_ms": 1617.311,
+      "issues": [],
+      "generation": {
+        "intent": "emotion",
+        "language": "ms",
+        "emotion_id": "fear",
+        "allowed_source_ids": [
+          "SRC-EMOTION-JUZ30-001"
+        ],
+        "record_ids": [
+          "KB-FEA-001-MS"
+        ],
+        "mapping_ids": [
+          "EMO-FEA-001"
+        ],
+        "evidence_count": 1,
+        "all_unreviewed": true,
+        "api_ms": 1089.626,
+        "complete": true,
+        "json_valid": true,
+        "finish_reason": "stop",
+        "usage": null,
+        "error_type": null
+      }
+    },
+    {
+      "case_id": "L11",
+      "type": "live",
+      "question": "I feel worried.",
+      "expected_language": "en",
+      "expected_intent": "emotion",
+      "expected_emotion": "worry",
+      "actual_status": "answered",
+      "passed": true,
+      "checks": {
+        "answered": true,
+        "language_route": true,
+        "intent": true,
+        "one_generation_attempt": true,
+        "api_attempted": true,
+        "citations_present": true,
+        "citation_details_present": true,
+        "development_warning": true,
+        "development_flags": true,
+        "no_validation_issues": true,
+        "complete": true,
+        "json_valid": true,
+        "finish_reason": true,
+        "evidence_unreviewed": true,
+        "emotion_filter": true,
+        "citation_allowlist": true
+      },
+      "answer": "I'm sorry you're feeling worried. From the available Juz 30 evidence, one reflection is that the repeated reminder of ease with hardship may encourage patience while a person also takes practical steps; it does not guarantee immediate relief or replace practical help. Another passage describes believing, doing good deeds, and encouraging one another to truth and patience, which may prompt reflection on constructive priorities and supportive relationships. These are educational reflections only, not a diagnosis or a promise that worry will quickly pass. If worry is weighing on you, consider reaching out to someone you trust or a qualified professional for support.",
+      "citations": [
+        "SRC-EMOTION-JUZ30-001"
+      ],
+      "citation_details": [
+        {
+          "source_id": "SRC-EMOTION-JUZ30-001",
+          "title": "QuranBuddies Juz 30 Emotion Mapping Dataset",
+          "url": null,
+          "attribution": null,
+          "record_ids": [
+            "KB-WOR-005-EN",
+            "KB-WOR-001-EN",
+            "KB-WOR-002-EN"
+          ],
+          "verse_ids": [
+            "92:5",
+            "92:6",
+            "92:7",
+            "94:5",
+            "94:6",
+            "103:1",
+            "103:2",
+            "103:3"
+          ]
+        }
+      ],
+      "processing_ms": 1836.643,
+      "issues": [],
+      "generation": {
+        "intent": "emotion",
+        "language": "en",
+        "emotion_id": "worry",
+        "allowed_source_ids": [
+          "SRC-EMOTION-JUZ30-001"
+        ],
+        "record_ids": [
+          "KB-WOR-005-EN",
+          "KB-WOR-001-EN",
+          "KB-WOR-002-EN"
+        ],
+        "mapping_ids": [
+          "EMO-WOR-005",
+          "EMO-WOR-001",
+          "EMO-WOR-002"
+        ],
+        "evidence_count": 3,
+        "all_unreviewed": true,
+        "api_ms": 1377.95,
+        "complete": true,
+        "json_valid": true,
+        "finish_reason": "stop",
+        "usage": null,
+        "error_type": null
+      }
+    },
+    {
+      "case_id": "L12",
+      "type": "live",
+      "question": "Saya berasa risau.",
+      "expected_language": "ms",
+      "expected_intent": "emotion",
+      "expected_emotion": "worry",
+      "actual_status": "answered",
+      "passed": true,
+      "checks": {
+        "answered": true,
+        "language_route": true,
+        "intent": true,
+        "one_generation_attempt": true,
+        "api_attempted": true,
+        "citations_present": true,
+        "citation_details_present": true,
+        "development_warning": true,
+        "development_flags": true,
+        "no_validation_issues": true,
+        "complete": true,
+        "json_valid": true,
+        "finish_reason": true,
+        "evidence_unreviewed": true,
+        "emotion_filter": true,
+        "citation_allowlist": true
+      },
+      "answer": "Terima kasih kerana berkongsi perasaan risau anda. Dalam bukti pembangunan Juz 30 yang tersedia, terdapat peringatan berulang tentang kemudahan bersama kesukaran yang boleh menggalakkan kesabaran sambil seseorang itu mengambil langkah praktikal; ini bukan jaminan kelegaan segera dan bukan pengganti bantuan praktikal. Bukti juga menyebut gambaran orang beriman yang beramal soleh serta saling berpesan dengan kebenaran dan kesabaran, yang boleh mendorong renungan tentang hubungan yang saling menyokong. Selain itu, ada gambaran sikap memberi, bertakwa dan membenarkan balasan terbaik yang boleh mendorong renungan tentang nilai dan tindakan dalam kemampuan diri, tanpa menjanjikan setiap masalah menjadi mudah. Perlu diingat bahawa maklumat ini ialah bahan pembangunan yang belum disemak secara bebas dan bukan penilaian keagamaan yang muktamad. Jika kerisauan ini berterusan atau membebankan, eloklah anda mempertimbangkan sokongan daripada orang yang dipercayai atau profesional.",
+      "citations": [
+        "SRC-EMOTION-JUZ30-001"
+      ],
+      "citation_details": [
+        {
+          "source_id": "SRC-EMOTION-JUZ30-001",
+          "title": "QuranBuddies Juz 30 Emotion Mapping Dataset",
+          "url": null,
+          "attribution": null,
+          "record_ids": [
+            "KB-WOR-005-MS",
+            "KB-WOR-001-MS",
+            "KB-WOR-002-MS"
+          ],
+          "verse_ids": [
+            "92:5",
+            "92:6",
+            "92:7",
+            "94:5",
+            "94:6",
+            "103:1",
+            "103:2",
+            "103:3"
+          ]
+        }
+      ],
+      "processing_ms": 1838.434,
+      "issues": [],
+      "generation": {
+        "intent": "emotion",
+        "language": "ms",
+        "emotion_id": "worry",
+        "allowed_source_ids": [
+          "SRC-EMOTION-JUZ30-001"
+        ],
+        "record_ids": [
+          "KB-WOR-005-MS",
+          "KB-WOR-001-MS",
+          "KB-WOR-002-MS"
+        ],
+        "mapping_ids": [
+          "EMO-WOR-005",
+          "EMO-WOR-001",
+          "EMO-WOR-002"
+        ],
+        "evidence_count": 3,
+        "all_unreviewed": true,
+        "api_ms": 1552.829,
+        "complete": true,
+        "json_valid": true,
+        "finish_reason": "stop",
+        "usage": null,
+        "error_type": null
+      }
+    },
+    {
+      "case_id": "L13",
+      "type": "live",
+      "question": "I feel happy.",
+      "expected_language": "en",
+      "expected_intent": "emotion",
+      "expected_emotion": "happiness",
+      "actual_status": "answered",
+      "passed": true,
+      "checks": {
+        "answered": true,
+        "language_route": true,
+        "intent": true,
+        "one_generation_attempt": true,
+        "api_attempted": true,
+        "citations_present": true,
+        "citation_details_present": true,
+        "development_warning": true,
+        "development_flags": true,
+        "no_validation_issues": true,
+        "complete": true,
+        "json_valid": true,
+        "finish_reason": true,
+        "evidence_unreviewed": true,
+        "emotion_filter": true,
+        "citation_allowlist": true
+      },
+      "answer": "In a moment of happiness, the available Juz 30 evidence suggests reflecting with gratitude on faith and opportunities to do good, while remembering the lasting spiritual reward described for those who believe and do good deeds. It also notes that happiness should not be treated as proof of divine favour or used to judge another person's faith. For success, the evidence mentions reflecting on responding with humility, praise and seeking forgiveness, without promising that every personal goal will succeed.",
+      "citations": [
+        "SRC-EMOTION-JUZ30-001"
+      ],
+      "citation_details": [
+        {
+          "source_id": "SRC-EMOTION-JUZ30-001",
+          "title": "QuranBuddies Juz 30 Emotion Mapping Dataset",
+          "url": null,
+          "attribution": null,
+          "record_ids": [
+            "KB-HAP-003-EN",
+            "KB-HAP-001-EN",
+            "KB-HAP-002-EN"
+          ],
+          "verse_ids": [
+            "98:7",
+            "98:8",
+            "108:1",
+            "108:2",
+            "108:3",
+            "110:1",
+            "110:2",
+            "110:3"
+          ]
+        }
+      ],
+      "processing_ms": 1631.515,
+      "issues": [],
+      "generation": {
+        "intent": "emotion",
+        "language": "en",
+        "emotion_id": "happiness",
+        "allowed_source_ids": [
+          "SRC-EMOTION-JUZ30-001"
+        ],
+        "record_ids": [
+          "KB-HAP-003-EN",
+          "KB-HAP-001-EN",
+          "KB-HAP-002-EN"
+        ],
+        "mapping_ids": [
+          "EMO-HAP-003",
+          "EMO-HAP-001",
+          "EMO-HAP-002"
+        ],
+        "evidence_count": 3,
+        "all_unreviewed": true,
+        "api_ms": 1326.196,
+        "complete": true,
+        "json_valid": true,
+        "finish_reason": "stop",
+        "usage": null,
+        "error_type": null
+      }
+    },
+    {
+      "case_id": "L14",
+      "type": "live",
+      "question": "Saya berasa gembira.",
+      "expected_language": "ms",
+      "expected_intent": "emotion",
+      "expected_emotion": "happiness",
+      "actual_status": "insufficient_evidence",
+      "passed": false,
+      "checks": {
+        "answered": false,
+        "language_route": true,
+        "intent": true,
+        "one_generation_attempt": true,
+        "api_attempted": true,
+        "citations_present": false,
+        "citation_details_present": false,
+        "development_warning": true,
+        "development_flags": true,
+        "no_validation_issues": false,
+        "complete": true,
+        "json_valid": true,
+        "finish_reason": true,
+        "evidence_unreviewed": true,
+        "emotion_filter": true,
+        "citation_allowlist": true
+      },
+      "answer": "Saya tidak dapat memberikan jawapan yang disokong oleh bukti pembangunan Juz 30 yang tersedia.",
+      "citations": [],
+      "citation_details": [],
+      "processing_ms": 1633.673,
+      "issues": [
+        "output_rejected",
+        "invalid_generated_verse_reference"
+      ],
+      "generation": {
+        "intent": "emotion",
+        "language": "ms",
+        "emotion_id": "happiness",
+        "allowed_source_ids": [
+          "SRC-EMOTION-JUZ30-001"
+        ],
+        "record_ids": [
+          "KB-HAP-003-MS",
+          "KB-HAP-001-MS",
+          "KB-HAP-002-MS"
+        ],
+        "mapping_ids": [
+          "EMO-HAP-003",
+          "EMO-HAP-001",
+          "EMO-HAP-002"
+        ],
+        "evidence_count": 3,
+        "all_unreviewed": true,
+        "api_ms": 1301.511,
+        "complete": true,
+        "json_valid": true,
+        "finish_reason": "stop",
+        "usage": null,
+        "error_type": null
+      }
+    }
+  ],
+  "summary": {
+    "local_passed": 9,
+    "local_planned": 9,
+    "live_passed": 13,
+    "live_executed": 14,
+    "live_planned": 14,
+    "generation_attempts": 14,
+    "complete_responses": 14,
+    "valid_json_responses": 14,
+    "mean_pipeline_ms": 2246.218,
+    "median_pipeline_ms": 1715.519,
+    "mean_api_ms": 1222.338,
+    "token_usage": {
+      "prompt_tokens": null,
+      "completion_tokens": null,
+      "total_tokens": null
+    },
+    "live_outcomes": {
+      "answered": 13,
+      "insufficient_evidence": 1
+    },
+    "production_approved": false,
+    "independent_religious_review": false
+  }
+}

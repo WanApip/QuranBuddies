@@ -1,0 +1,231 @@
+{
+  "checkpoint": "D12.5",
+  "surahs_tested": 37,
+  "expected_total_verses": 564,
+  "unauthorized_verses_returned": 0,
+  "passed": 37,
+  "results": [
+    {
+      "surah_no": 78,
+      "expected_verses": 40,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 79,
+      "expected_verses": 46,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 80,
+      "expected_verses": 42,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 81,
+      "expected_verses": 29,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 82,
+      "expected_verses": 19,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 83,
+      "expected_verses": 36,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 84,
+      "expected_verses": 25,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 85,
+      "expected_verses": 22,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 86,
+      "expected_verses": 17,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 87,
+      "expected_verses": 19,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 88,
+      "expected_verses": 26,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 89,
+      "expected_verses": 30,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 90,
+      "expected_verses": 20,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 91,
+      "expected_verses": 15,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 92,
+      "expected_verses": 21,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 93,
+      "expected_verses": 11,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 94,
+      "expected_verses": 8,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 95,
+      "expected_verses": 8,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 96,
+      "expected_verses": 19,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 97,
+      "expected_verses": 5,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 98,
+      "expected_verses": 8,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 99,
+      "expected_verses": 8,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 100,
+      "expected_verses": 11,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 101,
+      "expected_verses": 11,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 102,
+      "expected_verses": 8,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 103,
+      "expected_verses": 3,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 104,
+      "expected_verses": 9,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 105,
+      "expected_verses": 5,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 106,
+      "expected_verses": 4,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 107,
+      "expected_verses": 7,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 108,
+      "expected_verses": 3,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 109,
+      "expected_verses": 6,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 110,
+      "expected_verses": 3,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 111,
+      "expected_verses": 5,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 112,
+      "expected_verses": 4,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 113,
+      "expected_verses": 5,
+      "returned_verses": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 114,
+      "expected_verses": 6,
+      "returned_verses": 0,
+      "passed": true
+    }
+  ]
+}

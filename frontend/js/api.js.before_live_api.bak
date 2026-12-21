@@ -1,0 +1,135 @@
+"use strict";
+
+/* ========================================
+   QURANBUDDIES API CONFIGURATION
+======================================== */
+
+const QB_API_CONFIG = {
+
+    useMock: true,
+
+    baseUrl: "",
+
+    mockResponse: "mock/chat_response.json",
+
+    timeout: 30000
+
+};
+
+
+/* ========================================
+   MOCK API REQUEST
+======================================== */
+
+async function requestMockChat(payload) {
+
+    const response = await fetch(
+        QB_API_CONFIG.mockResponse,
+        {
+            cache: "no-store"
+        }
+    );
+
+    if (!response.ok) {
+        throw new Error(
+            "Unable to load mock response."
+        );
+    }
+
+    const data = await response.json();
+
+    // Simulate a short processing delay.
+    await new Promise(resolve => {
+        setTimeout(resolve, 700);
+    });
+
+    return data;
+
+}
+
+
+/* ========================================
+   REAL BACKEND API REQUEST
+======================================== */
+
+async function requestBackendChat(payload) {
+
+    const controller = new AbortController();
+
+    const timeoutId = setTimeout(() => {
+        controller.abort();
+    }, QB_API_CONFIG.timeout);
+
+    try {
+
+        const response = await fetch(
+            `${QB_API_CONFIG.baseUrl}/api/chat`,
+            {
+                method: "POST",
+
+                headers: {
+                    "Content-Type": "application/json"
+                },
+
+                body: JSON.stringify(payload),
+
+                signal: controller.signal
+            }
+        );
+
+        if (!response.ok) {
+            throw new Error(
+                `API error: ${response.status}`
+            );
+        }
+
+        return await response.json();
+
+    } finally {
+
+        clearTimeout(timeoutId);
+
+    }
+
+}
+
+
+/* ========================================
+   MAIN CHAT API FUNCTION
+======================================== */
+
+async function sendChatRequest(message, conversationId) {
+
+    if (
+        typeof message !== "string" ||
+        !message.trim()
+    ) {
+        throw new Error("Message cannot be empty.");
+    }
+
+    const payload = {
+        message: message.trim(),
+        conversation_id: conversationId
+    };
+
+    let result;
+
+    if (QB_API_CONFIG.useMock) {
+
+        result = await requestMockChat(payload);
+
+    } else {
+
+        result = await requestBackendChat(payload);
+
+    }
+
+    if (!result || typeof result.answer !== "string") {
+
+        throw new Error("Invalid API response.");
+
+    }
+
+    return result;
+
+}

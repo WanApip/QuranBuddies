@@ -1,0 +1,1226 @@
+{
+  "evaluation_type": "integration_smoke_test",
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "embedding_dimension": 384,
+  "emotion_ids": "explicit_ground_truth_labels",
+  "classifier_evaluated": false,
+  "formal_research_evaluation": false,
+  "knowledge_records": 84,
+  "staging_records": 1776,
+  "verified_records": 0,
+  "metrics": {
+    "B0_retest": {
+      "structural_passed": 12,
+      "rank_one_matched": 8,
+      "emotion_rank_one_matched": 4,
+      "emotion_top_three_matched": 7
+    },
+    "B1": {
+      "structural_passed": 12,
+      "rank_one_matched": 12,
+      "emotion_rank_one_matched": 8,
+      "emotion_top_three_matched": 8
+    }
+  },
+  "details": [
+    {
+      "test": "Tajweed English",
+      "query": "What is ikhfa in Tajweed?",
+      "category": "tajweed",
+      "language": "en",
+      "expected_emotion": null,
+      "expected_record": "KB-TAJ-005",
+      "B0_retest": {
+        "rank_one_matched": true,
+        "top_three_matched": true,
+        "results": [
+          {
+            "record_id": "knowledge:KB-TAJ-005-EN",
+            "emotion_id": null,
+            "mapping_id": null,
+            "similarity": 0.7919125556945801,
+            "evidence": "Ikhfa Haqiqi: Nun sakinah or tanwin is pronounced with concealment and nasalization for two counts when followed by one of the fifteen letters of Ikhfa Haqiqi.",
+            "verse_ids": [
+              "79:37",
+              "79:44",
+              "80:12",
+              "80:22",
+              "80:6"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-TAJ-006-EN",
+            "emotion_id": null,
+            "mapping_id": null,
+            "similarity": 0.7847143411636353,
+            "evidence": "Ikhfa Shafawi: Mim sakinah is pronounced with concealment and nasalization for two counts when followed by ba.",
+            "verse_ids": [
+              "79:14",
+              "81:22",
+              "96:14"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-TAJ-004-EN",
+            "emotion_id": null,
+            "mapping_id": null,
+            "similarity": 0.7708667516708374,
+            "evidence": "Iqlab: When nun sakinah or tanwin is followed by ba, its sound changes into a concealed mim sound with nasalization for two counts.",
+            "verse_ids": [
+              "80:27",
+              "86:7",
+              "91:12"
+            ]
+          }
+        ]
+      },
+      "B1": {
+        "rank_one_matched": true,
+        "top_three_matched": true,
+        "results": [
+          {
+            "record_id": "knowledge:KB-TAJ-005-EN",
+            "emotion_id": null,
+            "mapping_id": null,
+            "similarity": 0.7919125556945801,
+            "evidence": "Ikhfa Haqiqi: Nun sakinah or tanwin is pronounced with concealment and nasalization for two counts when followed by one of the fifteen letters of Ikhfa Haqiqi.",
+            "verse_ids": [
+              "79:37",
+              "79:44",
+              "80:12",
+              "80:22",
+              "80:6"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-TAJ-006-EN",
+            "emotion_id": null,
+            "mapping_id": null,
+            "similarity": 0.7847143411636353,
+            "evidence": "Ikhfa Shafawi: Mim sakinah is pronounced with concealment and nasalization for two counts when followed by ba.",
+            "verse_ids": [
+              "79:14",
+              "81:22",
+              "96:14"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-TAJ-004-EN",
+            "emotion_id": null,
+            "mapping_id": null,
+            "similarity": 0.7708667516708374,
+            "evidence": "Iqlab: When nun sakinah or tanwin is followed by ba, its sound changes into a concealed mim sound with nasalization for two counts.",
+            "verse_ids": [
+              "80:27",
+              "86:7",
+              "91:12"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "test": "Tajweed Malay",
+      "query": "Apakah maksud ikhfa dalam ilmu tajwid?",
+      "category": "tajweed",
+      "language": "ms",
+      "expected_emotion": null,
+      "expected_record": "KB-TAJ-005",
+      "B0_retest": {
+        "rank_one_matched": true,
+        "top_three_matched": true,
+        "results": [
+          {
+            "record_id": "knowledge:KB-TAJ-005-MS",
+            "emotion_id": null,
+            "mapping_id": null,
+            "similarity": 0.8233762979507446,
+            "evidence": "Ikhfa Hakiki: Nun sakinah atau tanwin dibaca secara samar dengan dengung dua harakat apabila diikuti salah satu daripada 15 huruf ikhfa hakiki.",
+            "verse_ids": [
+              "79:37",
+              "79:44",
+              "80:12",
+              "80:22",
+              "80:6"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-TAJ-006-MS",
+            "emotion_id": null,
+            "mapping_id": null,
+            "similarity": 0.8051589131355286,
+            "evidence": "Ikhfa Syafawi: Mim sakinah dibaca secara samar dengan dengung dua harakat apabila diikuti huruf ba.",
+            "verse_ids": [
+              "79:14",
+              "81:22",
+              "96:14"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-TAJ-001-MS",
+            "emotion_id": null,
+            "mapping_id": null,
+            "similarity": 0.79508376121521,
+            "evidence": "Izhar Halqi: Nun sakinah atau tanwin dibaca dengan jelas apabila diikuti salah satu daripada enam huruf halqi.",
+            "verse_ids": [
+              "113:3",
+              "113:5",
+              "79:31"
+            ]
+          }
+        ]
+      },
+      "B1": {
+        "rank_one_matched": true,
+        "top_three_matched": true,
+        "results": [
+          {
+            "record_id": "knowledge:KB-TAJ-005-MS",
+            "emotion_id": null,
+            "mapping_id": null,
+            "similarity": 0.8233762979507446,
+            "evidence": "Ikhfa Hakiki: Nun sakinah atau tanwin dibaca secara samar dengan dengung dua harakat apabila diikuti salah satu daripada 15 huruf ikhfa hakiki.",
+            "verse_ids": [
+              "79:37",
+              "79:44",
+              "80:12",
+              "80:22",
+              "80:6"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-TAJ-006-MS",
+            "emotion_id": null,
+            "mapping_id": null,
+            "similarity": 0.8051589131355286,
+            "evidence": "Ikhfa Syafawi: Mim sakinah dibaca secara samar dengan dengung dua harakat apabila diikuti huruf ba.",
+            "verse_ids": [
+              "79:14",
+              "81:22",
+              "96:14"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-TAJ-001-MS",
+            "emotion_id": null,
+            "mapping_id": null,
+            "similarity": 0.79508376121521,
+            "evidence": "Izhar Halqi: Nun sakinah atau tanwin dibaca dengan jelas apabila diikuti salah satu daripada enam huruf halqi.",
+            "verse_ids": [
+              "113:3",
+              "113:5",
+              "79:31"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "test": "Stories English",
+      "query": "Tell me about the People of the Elephant.",
+      "category": "story",
+      "language": "en",
+      "expected_emotion": null,
+      "expected_record": "KB-ST-001",
+      "B0_retest": {
+        "rank_one_matched": true,
+        "top_three_matched": true,
+        "results": [
+          {
+            "record_id": "knowledge:KB-ST-001-EN",
+            "emotion_id": null,
+            "mapping_id": null,
+            "similarity": 0.8476863503456116,
+            "evidence": "Surah Al-Fil recalls how Allah dealt with the People of the Elephant: their scheme was made futile, birds came in flocks and pelted them with stones, and they were left like chewed-up chaff.",
+            "verse_ids": [
+              "105:1",
+              "105:2",
+              "105:3",
+              "105:4",
+              "105:5"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-ST-004-EN",
+            "emotion_id": null,
+            "mapping_id": null,
+            "similarity": 0.8190187215805054,
+            "evidence": "Surah Al-Fajr recalls how Allah dealt with 'Ad of Iram, Thamud who carved rocks in the valley, and Pharaoh. The passage says that they transgressed in the land and spread corruption, after which punishment came upon them.",
+            "verse_ids": [
+              "89:10",
+              "89:11",
+              "89:12",
+              "89:13",
+              "89:14",
+              "89:6",
+              "89:7",
+              "89:8",
+              "89:9"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-ST-003-EN",
+            "emotion_id": null,
+            "mapping_id": null,
+            "similarity": 0.8091603517532349,
+            "evidence": "Surah An-Nazi'at recounts Musa's call in the sacred valley of Tuwa and his command to go to Pharaoh, who had transgressed. Musa showed him a great sign, but Pharaoh denied and disobeyed, gathered his people and claimed supreme lordship. Allah then seized him as a warning.",
+            "verse_ids": [
+              "79:15",
+              "79:16",
+              "79:17",
+              "79:18",
+              "79:19",
+              "79:20",
+              "79:21",
+              "79:22",
+              "79:23",
+              "79:24",
+              "79:25",
+              "79:26"
+            ]
+          }
+        ]
+      },
+      "B1": {
+        "rank_one_matched": true,
+        "top_three_matched": true,
+        "results": [
+          {
+            "record_id": "knowledge:KB-ST-001-EN",
+            "emotion_id": null,
+            "mapping_id": null,
+            "similarity": 0.8476863503456116,
+            "evidence": "Surah Al-Fil recalls how Allah dealt with the People of the Elephant: their scheme was made futile, birds came in flocks and pelted them with stones, and they were left like chewed-up chaff.",
+            "verse_ids": [
+              "105:1",
+              "105:2",
+              "105:3",
+              "105:4",
+              "105:5"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-ST-004-EN",
+            "emotion_id": null,
+            "mapping_id": null,
+            "similarity": 0.8190187215805054,
+            "evidence": "Surah Al-Fajr recalls how Allah dealt with 'Ad of Iram, Thamud who carved rocks in the valley, and Pharaoh. The passage says that they transgressed in the land and spread corruption, after which punishment came upon them.",
+            "verse_ids": [
+              "89:10",
+              "89:11",
+              "89:12",
+              "89:13",
+              "89:14",
+              "89:6",
+              "89:7",
+              "89:8",
+              "89:9"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-ST-003-EN",
+            "emotion_id": null,
+            "mapping_id": null,
+            "similarity": 0.8091603517532349,
+            "evidence": "Surah An-Nazi'at recounts Musa's call in the sacred valley of Tuwa and his command to go to Pharaoh, who had transgressed. Musa showed him a great sign, but Pharaoh denied and disobeyed, gathered his people and claimed supreme lordship. Allah then seized him as a warning.",
+            "verse_ids": [
+              "79:15",
+              "79:16",
+              "79:17",
+              "79:18",
+              "79:19",
+              "79:20",
+              "79:21",
+              "79:22",
+              "79:23",
+              "79:24",
+              "79:25",
+              "79:26"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "test": "Stories Malay",
+      "query": "Ceritakan tentang tentera bergajah.",
+      "category": "story",
+      "language": "ms",
+      "expected_emotion": null,
+      "expected_record": "KB-ST-001",
+      "B0_retest": {
+        "rank_one_matched": true,
+        "top_three_matched": true,
+        "results": [
+          {
+            "record_id": "knowledge:KB-ST-001-MS",
+            "emotion_id": null,
+            "mapping_id": null,
+            "similarity": 0.8199094533920288,
+            "evidence": "Surah Al-Fil mengingatkan bagaimana Allah bertindak terhadap tentera bergajah: rancangan mereka digagalkan, burung-burung datang berkumpulan lalu melontar mereka dengan batu, dan akhirnya mereka menjadi seperti daun yang dimakan.",
+            "verse_ids": [
+              "105:1",
+              "105:2",
+              "105:3",
+              "105:4",
+              "105:5"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-ST-002-MS",
+            "emotion_id": null,
+            "mapping_id": null,
+            "similarity": 0.7923128008842468,
+            "evidence": "Surah Al-Buruj mengecam kaum yang menggali parit berapi dan duduk menyaksikan apa yang dilakukan terhadap orang-orang beriman. Ayat-ayat ini menyatakan bahawa mereka menjadi sasaran kerana beriman kepada Allah, serta memberi amaran kepada mereka yang menindas lelaki dan wanita beriman lalu tidak bertaubat.",
+            "verse_ids": [
+              "85:10",
+              "85:4",
+              "85:5",
+              "85:6",
+              "85:7",
+              "85:8",
+              "85:9"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-ST-003-MS",
+            "emotion_id": null,
+            "mapping_id": null,
+            "similarity": 0.7909796237945557,
+            "evidence": "Surah An-Nazi'at menceritakan seruan kepada Nabi Musa di lembah suci Tuwa dan perintah supaya baginda pergi kepada Firaun yang melampaui batas. Nabi Musa menunjukkan tanda yang besar, tetapi Firaun mendustakan dan menderhaka, menghimpunkan kaumnya serta mendakwa dirinya tuhan yang tertinggi. Kemudian Allah mengazabnya sebagai pengajaran.",
+            "verse_ids": [
+              "79:15",
+              "79:16",
+              "79:17",
+              "79:18",
+              "79:19",
+              "79:20",
+              "79:21",
+              "79:22",
+              "79:23",
+              "79:24",
+              "79:25",
+              "79:26"
+            ]
+          }
+        ]
+      },
+      "B1": {
+        "rank_one_matched": true,
+        "top_three_matched": true,
+        "results": [
+          {
+            "record_id": "knowledge:KB-ST-001-MS",
+            "emotion_id": null,
+            "mapping_id": null,
+            "similarity": 0.8199094533920288,
+            "evidence": "Surah Al-Fil mengingatkan bagaimana Allah bertindak terhadap tentera bergajah: rancangan mereka digagalkan, burung-burung datang berkumpulan lalu melontar mereka dengan batu, dan akhirnya mereka menjadi seperti daun yang dimakan.",
+            "verse_ids": [
+              "105:1",
+              "105:2",
+              "105:3",
+              "105:4",
+              "105:5"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-ST-002-MS",
+            "emotion_id": null,
+            "mapping_id": null,
+            "similarity": 0.7923128008842468,
+            "evidence": "Surah Al-Buruj mengecam kaum yang menggali parit berapi dan duduk menyaksikan apa yang dilakukan terhadap orang-orang beriman. Ayat-ayat ini menyatakan bahawa mereka menjadi sasaran kerana beriman kepada Allah, serta memberi amaran kepada mereka yang menindas lelaki dan wanita beriman lalu tidak bertaubat.",
+            "verse_ids": [
+              "85:10",
+              "85:4",
+              "85:5",
+              "85:6",
+              "85:7",
+              "85:8",
+              "85:9"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-ST-003-MS",
+            "emotion_id": null,
+            "mapping_id": null,
+            "similarity": 0.7909796237945557,
+            "evidence": "Surah An-Nazi'at menceritakan seruan kepada Nabi Musa di lembah suci Tuwa dan perintah supaya baginda pergi kepada Firaun yang melampaui batas. Nabi Musa menunjukkan tanda yang besar, tetapi Firaun mendustakan dan menderhaka, menghimpunkan kaumnya serta mendakwa dirinya tuhan yang tertinggi. Kemudian Allah mengazabnya sebagai pengajaran.",
+            "verse_ids": [
+              "79:15",
+              "79:16",
+              "79:17",
+              "79:18",
+              "79:19",
+              "79:20",
+              "79:21",
+              "79:22",
+              "79:23",
+              "79:24",
+              "79:25",
+              "79:26"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "test": "Emotion English",
+      "query": "I feel sad and need comfort.",
+      "category": "emotion",
+      "language": "en",
+      "expected_emotion": "sadness",
+      "expected_record": null,
+      "B0_retest": {
+        "rank_one_matched": true,
+        "top_three_matched": true,
+        "results": [
+          {
+            "record_id": "knowledge:KB-SAD-001-EN",
+            "emotion_id": "sadness",
+            "mapping_id": "EMO-SAD-001",
+            "similarity": 0.8376803994178772,
+            "evidence": "The passage offers reassurance and hope. A reader experiencing sadness may reflect on its reminder that hardship does not mean being abandoned. This is reflection, not a promise of a particular outcome.",
+            "verse_ids": [
+              "93:3",
+              "93:4",
+              "93:5"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-SAD-002-EN",
+            "emotion_id": "sadness",
+            "mapping_id": "EMO-SAD-002",
+            "similarity": 0.835323691368103,
+            "evidence": "These verses recall care, guidance and provision. They may prompt a sad reader to reflect on support and blessings, without assuming that every person's circumstances are the same.",
+            "verse_ids": [
+              "93:6",
+              "93:7",
+              "93:8"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-SAD-005-EN",
+            "emotion_id": "sadness",
+            "mapping_id": "EMO-SAD-005",
+            "similarity": 0.8288551568984985,
+            "evidence": "These verses describe the tranquil soul and its return to its Lord. Someone experiencing sadness may regard this as a spiritual image of peace to hope and pray for. Feeling sad does not indicate a lack of faith, and this passage does not mean that a person must always feel tranquil.",
+            "verse_ids": [
+              "89:27",
+              "89:28",
+              "89:29",
+              "89:30"
+            ]
+          }
+        ]
+      },
+      "B1": {
+        "rank_one_matched": true,
+        "top_three_matched": true,
+        "results": [
+          {
+            "record_id": "knowledge:KB-SAD-001-EN",
+            "emotion_id": "sadness",
+            "mapping_id": "EMO-SAD-001",
+            "similarity": 0.8376803994178772,
+            "evidence": "The passage offers reassurance and hope. A reader experiencing sadness may reflect on its reminder that hardship does not mean being abandoned. This is reflection, not a promise of a particular outcome.",
+            "verse_ids": [
+              "93:3",
+              "93:4",
+              "93:5"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-SAD-002-EN",
+            "emotion_id": "sadness",
+            "mapping_id": "EMO-SAD-002",
+            "similarity": 0.835323691368103,
+            "evidence": "These verses recall care, guidance and provision. They may prompt a sad reader to reflect on support and blessings, without assuming that every person's circumstances are the same.",
+            "verse_ids": [
+              "93:6",
+              "93:7",
+              "93:8"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-SAD-005-EN",
+            "emotion_id": "sadness",
+            "mapping_id": "EMO-SAD-005",
+            "similarity": 0.8288551568984985,
+            "evidence": "These verses describe the tranquil soul and its return to its Lord. Someone experiencing sadness may regard this as a spiritual image of peace to hope and pray for. Feeling sad does not indicate a lack of faith, and this passage does not mean that a person must always feel tranquil.",
+            "verse_ids": [
+              "89:27",
+              "89:28",
+              "89:29",
+              "89:30"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "test": "Emotion Malay",
+      "query": "Saya berasa sedih dan memerlukan ketenangan.",
+      "category": "emotion",
+      "language": "ms",
+      "expected_emotion": "sadness",
+      "expected_record": null,
+      "B0_retest": {
+        "rank_one_matched": true,
+        "top_three_matched": true,
+        "results": [
+          {
+            "record_id": "knowledge:KB-SAD-001-MS",
+            "emotion_id": "sadness",
+            "mapping_id": "EMO-SAD-001",
+            "similarity": 0.7798579931259155,
+            "evidence": "Petikan ini membawa mesej ketenangan dan harapan. Pembaca yang sedang bersedih boleh merenungkan peringatan bahawa kesukaran tidak bermakna dirinya ditinggalkan. Ini ialah renungan, bukan janji tentang hasil tertentu.",
+            "verse_ids": [
+              "93:3",
+              "93:4",
+              "93:5"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-SAD-005-MS",
+            "emotion_id": "sadness",
+            "mapping_id": "EMO-SAD-005",
+            "similarity": 0.7713028788566589,
+            "evidence": "Ayat-ayat ini menggambarkan jiwa yang tenang dan kepulangannya kepada Tuhannya. Seseorang yang sedang bersedih boleh mengambil gambaran ini sebagai harapan terhadap kedamaian rohani dan berdoa memohonnya. Kesedihan bukan tanda seseorang kurang beriman, dan petikan ini tidak bermaksud seseorang mesti sentiasa berasa tenang.",
+            "verse_ids": [
+              "89:27",
+              "89:28",
+              "89:29",
+              "89:30"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-SAD-003-MS",
+            "emotion_id": "sadness",
+            "mapping_id": "EMO-SAD-003",
+            "similarity": 0.7673701047897339,
+            "evidence": "Petikan ini menyebut kelapangan dada dan pengangkatan beban. Ia boleh mengajak pembaca merenungkan kelapangan dan kekuatan yang diperbaharui; ia bukan jaminan bahawa kesukaran peribadi akan segera hilang.",
+            "verse_ids": [
+              "94:1",
+              "94:2",
+              "94:3",
+              "94:4"
+            ]
+          }
+        ]
+      },
+      "B1": {
+        "rank_one_matched": true,
+        "top_three_matched": true,
+        "results": [
+          {
+            "record_id": "knowledge:KB-SAD-001-MS",
+            "emotion_id": "sadness",
+            "mapping_id": "EMO-SAD-001",
+            "similarity": 0.7798579931259155,
+            "evidence": "Petikan ini membawa mesej ketenangan dan harapan. Pembaca yang sedang bersedih boleh merenungkan peringatan bahawa kesukaran tidak bermakna dirinya ditinggalkan. Ini ialah renungan, bukan janji tentang hasil tertentu.",
+            "verse_ids": [
+              "93:3",
+              "93:4",
+              "93:5"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-SAD-005-MS",
+            "emotion_id": "sadness",
+            "mapping_id": "EMO-SAD-005",
+            "similarity": 0.7713028788566589,
+            "evidence": "Ayat-ayat ini menggambarkan jiwa yang tenang dan kepulangannya kepada Tuhannya. Seseorang yang sedang bersedih boleh mengambil gambaran ini sebagai harapan terhadap kedamaian rohani dan berdoa memohonnya. Kesedihan bukan tanda seseorang kurang beriman, dan petikan ini tidak bermaksud seseorang mesti sentiasa berasa tenang.",
+            "verse_ids": [
+              "89:27",
+              "89:28",
+              "89:29",
+              "89:30"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-SAD-003-MS",
+            "emotion_id": "sadness",
+            "mapping_id": "EMO-SAD-003",
+            "similarity": 0.7673701047897339,
+            "evidence": "Petikan ini menyebut kelapangan dada dan pengangkatan beban. Ia boleh mengajak pembaca merenungkan kelapangan dan kekuatan yang diperbaharui; ia bukan jaminan bahawa kesukaran peribadi akan segera hilang.",
+            "verse_ids": [
+              "94:1",
+              "94:2",
+              "94:3",
+              "94:4"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "test": "Fear English",
+      "query": "I feel afraid and need reassurance.",
+      "category": "emotion",
+      "language": "en",
+      "expected_emotion": "fear",
+      "expected_record": null,
+      "B0_retest": {
+        "rank_one_matched": false,
+        "top_three_matched": true,
+        "results": [
+          {
+            "record_id": "knowledge:KB-SAD-004-EN",
+            "emotion_id": "sadness",
+            "mapping_id": "EMO-SAD-004",
+            "similarity": 0.834082841873169,
+            "evidence": "The repeated reminder of ease with hardship may encourage patience and hope. It should not be presented as a guarantee of a quick solution to every difficulty.",
+            "verse_ids": [
+              "94:5",
+              "94:6"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-FEA-004-EN",
+            "emotion_id": "fear",
+            "mapping_id": "EMO-FEA-004",
+            "similarity": 0.8312039375305176,
+            "evidence": "These verses describe the person who fears standing before their Lord and restrains the self from desire. This is reverential fear in a religious and moral context, not everyday panic.",
+            "verse_ids": [
+              "79:40",
+              "79:41"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-SAD-001-EN",
+            "emotion_id": "sadness",
+            "mapping_id": "EMO-SAD-001",
+            "similarity": 0.8306496143341064,
+            "evidence": "The passage offers reassurance and hope. A reader experiencing sadness may reflect on its reminder that hardship does not mean being abandoned. This is reflection, not a promise of a particular outcome.",
+            "verse_ids": [
+              "93:3",
+              "93:4",
+              "93:5"
+            ]
+          }
+        ]
+      },
+      "B1": {
+        "rank_one_matched": true,
+        "top_three_matched": true,
+        "results": [
+          {
+            "record_id": "knowledge:KB-FEA-004-EN",
+            "emotion_id": "fear",
+            "mapping_id": "EMO-FEA-004",
+            "similarity": 0.8312039375305176,
+            "evidence": "These verses describe the person who fears standing before their Lord and restrains the self from desire. This is reverential fear in a religious and moral context, not everyday panic.",
+            "verse_ids": [
+              "79:40",
+              "79:41"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-FEA-005-EN",
+            "emotion_id": "fear",
+            "mapping_id": "EMO-FEA-005",
+            "similarity": 0.8223820328712463,
+            "evidence": "These verses describe how the person who fears will take heed of reminders, while the most wretched turns away. They may guide reflection on accountability and attentiveness to divine guidance. Their context is not ordinary fear, panic or anxiety, and they should not be presented as a technique for managing those feelings.",
+            "verse_ids": [
+              "87:10",
+              "87:11",
+              "87:12",
+              "87:13"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-FEA-002-EN",
+            "emotion_id": "fear",
+            "mapping_id": "EMO-FEA-002",
+            "similarity": 0.8115115165710449,
+            "evidence": "This surah teaches seeking refuge in the Lord, King and God of humankind from the whisperer. Do not equate every anxious thought with the specific description in these verses.",
+            "verse_ids": [
+              "114:1",
+              "114:2",
+              "114:3",
+              "114:4",
+              "114:5",
+              "114:6"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "test": "Fear Malay",
+      "query": "Saya berasa takut dan memerlukan kekuatan.",
+      "category": "emotion",
+      "language": "ms",
+      "expected_emotion": "fear",
+      "expected_record": null,
+      "B0_retest": {
+        "rank_one_matched": false,
+        "top_three_matched": true,
+        "results": [
+          {
+            "record_id": "knowledge:KB-SAD-003-MS",
+            "emotion_id": "sadness",
+            "mapping_id": "EMO-SAD-003",
+            "similarity": 0.7772012948989868,
+            "evidence": "Petikan ini menyebut kelapangan dada dan pengangkatan beban. Ia boleh mengajak pembaca merenungkan kelapangan dan kekuatan yang diperbaharui; ia bukan jaminan bahawa kesukaran peribadi akan segera hilang.",
+            "verse_ids": [
+              "94:1",
+              "94:2",
+              "94:3",
+              "94:4"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-FEA-004-MS",
+            "emotion_id": "fear",
+            "mapping_id": "EMO-FEA-004",
+            "similarity": 0.7663094401359558,
+            "evidence": "Ayat-ayat ini menggambarkan orang yang takut akan keadaan berdiri di hadapan Tuhannya serta menahan diri daripada hawa nafsu. Ini ialah rasa takut dalam konteks keagamaan dan moral, bukan panik harian.",
+            "verse_ids": [
+              "79:40",
+              "79:41"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-SAD-001-MS",
+            "emotion_id": "sadness",
+            "mapping_id": "EMO-SAD-001",
+            "similarity": 0.7618556618690491,
+            "evidence": "Petikan ini membawa mesej ketenangan dan harapan. Pembaca yang sedang bersedih boleh merenungkan peringatan bahawa kesukaran tidak bermakna dirinya ditinggalkan. Ini ialah renungan, bukan janji tentang hasil tertentu.",
+            "verse_ids": [
+              "93:3",
+              "93:4",
+              "93:5"
+            ]
+          }
+        ]
+      },
+      "B1": {
+        "rank_one_matched": true,
+        "top_three_matched": true,
+        "results": [
+          {
+            "record_id": "knowledge:KB-FEA-004-MS",
+            "emotion_id": "fear",
+            "mapping_id": "EMO-FEA-004",
+            "similarity": 0.7663094401359558,
+            "evidence": "Ayat-ayat ini menggambarkan orang yang takut akan keadaan berdiri di hadapan Tuhannya serta menahan diri daripada hawa nafsu. Ini ialah rasa takut dalam konteks keagamaan dan moral, bukan panik harian.",
+            "verse_ids": [
+              "79:40",
+              "79:41"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-FEA-003-MS",
+            "emotion_id": "fear",
+            "mapping_id": "EMO-FEA-003",
+            "similarity": 0.7598876953125,
+            "evidence": "Ayat-ayat ini mengingatkan kaum Quraisy supaya menyembah Tuhan pemilik Rumah itu, yang memberi makanan ketika kelaparan dan keamanan daripada ketakutan. Konteks seruan kepada kaum Quraisy perlu dikekalkan.",
+            "verse_ids": [
+              "106:3",
+              "106:4"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-FEA-002-MS",
+            "emotion_id": "fear",
+            "mapping_id": "EMO-FEA-002",
+            "similarity": 0.7594580054283142,
+            "evidence": "Surah ini mengajar supaya memohon perlindungan kepada Tuhan, Raja dan sembahan manusia daripada pembisik. Jangan samakan setiap fikiran yang merisaukan dengan gambaran khusus dalam ayat-ayat ini.",
+            "verse_ids": [
+              "114:1",
+              "114:2",
+              "114:3",
+              "114:4",
+              "114:5",
+              "114:6"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "test": "Worry English",
+      "query": "I am worried about my future.",
+      "category": "emotion",
+      "language": "en",
+      "expected_emotion": "worry",
+      "expected_record": null,
+      "B0_retest": {
+        "rank_one_matched": true,
+        "top_three_matched": true,
+        "results": [
+          {
+            "record_id": "knowledge:KB-WOR-003-EN",
+            "emotion_id": "worry",
+            "mapping_id": "EMO-WOR-003",
+            "similarity": 0.8184183239936829,
+            "evidence": "These verses speak about the soul, its awareness of right and wrong, and the importance of purification. When worry relates to a choice or uncertainty about how to act, readers may reflect on their values and the next responsible step. They do not suggest that worry is caused by moral failure or that every concern can be resolved through self-blame.",
+            "verse_ids": [
+              "91:10",
+              "91:7",
+              "91:8",
+              "91:9"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-SAD-004-EN",
+            "emotion_id": "sadness",
+            "mapping_id": "EMO-SAD-004",
+            "similarity": 0.8135918378829956,
+            "evidence": "The repeated reminder of ease with hardship may encourage patience and hope. It should not be presented as a guarantee of a quick solution to every difficulty.",
+            "verse_ids": [
+              "94:5",
+              "94:6"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-FEA-004-EN",
+            "emotion_id": "fear",
+            "mapping_id": "EMO-FEA-004",
+            "similarity": 0.8094161748886108,
+            "evidence": "These verses describe the person who fears standing before their Lord and restrains the self from desire. This is reverential fear in a religious and moral context, not everyday panic.",
+            "verse_ids": [
+              "79:40",
+              "79:41"
+            ]
+          }
+        ]
+      },
+      "B1": {
+        "rank_one_matched": true,
+        "top_three_matched": true,
+        "results": [
+          {
+            "record_id": "knowledge:KB-WOR-003-EN",
+            "emotion_id": "worry",
+            "mapping_id": "EMO-WOR-003",
+            "similarity": 0.8184183239936829,
+            "evidence": "These verses speak about the soul, its awareness of right and wrong, and the importance of purification. When worry relates to a choice or uncertainty about how to act, readers may reflect on their values and the next responsible step. They do not suggest that worry is caused by moral failure or that every concern can be resolved through self-blame.",
+            "verse_ids": [
+              "91:10",
+              "91:7",
+              "91:8",
+              "91:9"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-WOR-005-EN",
+            "emotion_id": "worry",
+            "mapping_id": "EMO-WOR-005",
+            "similarity": 0.8013514280319214,
+            "evidence": "The repeated reminder of ease with hardship may encourage patience while a person also takes practical steps. It is not a guarantee of immediate relief or a substitute for practical help.",
+            "verse_ids": [
+              "94:5",
+              "94:6"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-WOR-006-EN",
+            "emotion_id": "worry",
+            "mapping_id": "EMO-WOR-006",
+            "similarity": 0.7938315868377686,
+            "evidence": "These verses portray the tranquil soul returning to its Lord. Someone experiencing worry may regard this as a spiritual hope to aspire to, while recognizing that the passage describes a spiritual state rather than an immediate method for stopping worry. Feeling worried does not mean that a person has failed spiritually.",
+            "verse_ids": [
+              "89:27",
+              "89:28",
+              "89:29",
+              "89:30"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "test": "Worry Malay",
+      "query": "Saya risau tentang masa depan.",
+      "category": "emotion",
+      "language": "ms",
+      "expected_emotion": "worry",
+      "expected_record": null,
+      "B0_retest": {
+        "rank_one_matched": false,
+        "top_three_matched": false,
+        "results": [
+          {
+            "record_id": "knowledge:KB-SAD-001-MS",
+            "emotion_id": "sadness",
+            "mapping_id": "EMO-SAD-001",
+            "similarity": 0.7896016836166382,
+            "evidence": "Petikan ini membawa mesej ketenangan dan harapan. Pembaca yang sedang bersedih boleh merenungkan peringatan bahawa kesukaran tidak bermakna dirinya ditinggalkan. Ini ialah renungan, bukan janji tentang hasil tertentu.",
+            "verse_ids": [
+              "93:3",
+              "93:4",
+              "93:5"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-FEA-006-MS",
+            "emotion_id": "fear",
+            "mapping_id": "EMO-FEA-006",
+            "similarity": 0.7858716249465942,
+            "evidence": "Surah ini menggambarkan peristiwa akhir bumi dan diperlihatkannya amalan, termasuk amalan yang sekecil-kecilnya. Bagi pembaca yang merenungkan pertanggungjawaban di hadapan Allah, ayat-ayat ini mengajak kepada kesedaran terhadap tindakan sendiri. Petikan ini bukan jaminan bahawa rasa takut akan hilang dan tidak patut digunakan untuk menakut-nakutkan atau memalukan seseorang yang sedang cemas.",
+            "verse_ids": [
+              "99:1",
+              "99:2",
+              "99:3",
+              "99:4",
+              "99:5",
+              "99:6",
+              "99:7",
+              "99:8"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-FEA-004-MS",
+            "emotion_id": "fear",
+            "mapping_id": "EMO-FEA-004",
+            "similarity": 0.7857551574707031,
+            "evidence": "Ayat-ayat ini menggambarkan orang yang takut akan keadaan berdiri di hadapan Tuhannya serta menahan diri daripada hawa nafsu. Ini ialah rasa takut dalam konteks keagamaan dan moral, bukan panik harian.",
+            "verse_ids": [
+              "79:40",
+              "79:41"
+            ]
+          }
+        ]
+      },
+      "B1": {
+        "rank_one_matched": true,
+        "top_three_matched": true,
+        "results": [
+          {
+            "record_id": "knowledge:KB-WOR-003-MS",
+            "emotion_id": "worry",
+            "mapping_id": "EMO-WOR-003",
+            "similarity": 0.7810541391372681,
+            "evidence": "Ayat-ayat ini menyebut jiwa, kesedarannya tentang jalan yang baik dan buruk, serta kepentingan menyucikannya. Jika kebimbangan berkaitan dengan pilihan atau ketidakpastian tentang tindakan yang patut diambil, pembaca boleh merenungkan nilai diri dan langkah yang bertanggungjawab. Ayat-ayat ini tidak menyatakan bahawa kebimbangan berpunca daripada kegagalan moral atau bahawa setiap kebimbangan boleh diselesaikan melalui menyalahkan diri.",
+            "verse_ids": [
+              "91:10",
+              "91:7",
+              "91:8",
+              "91:9"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-WOR-005-MS",
+            "emotion_id": "worry",
+            "mapping_id": "EMO-WOR-005",
+            "similarity": 0.7805367708206177,
+            "evidence": "Peringatan berulang tentang kemudahan bersama kesukaran boleh menggalakkan kesabaran sambil seseorang mengambil langkah praktikal. Ia bukan jaminan kelegaan segera atau pengganti bantuan praktikal.",
+            "verse_ids": [
+              "94:5",
+              "94:6"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-WOR-006-MS",
+            "emotion_id": "worry",
+            "mapping_id": "EMO-WOR-006",
+            "similarity": 0.7780947089195251,
+            "evidence": "Ayat-ayat ini menggambarkan jiwa yang tenang kembali kepada Tuhannya. Seseorang yang berasa bimbang boleh melihatnya sebagai harapan rohani yang ingin dicapai, sambil memahami bahawa petikan ini menggambarkan suatu keadaan rohani dan bukan cara segera untuk menghentikan kebimbangan. Berasa bimbang tidak bermakna seseorang gagal dari segi rohani.",
+            "verse_ids": [
+              "89:27",
+              "89:28",
+              "89:29",
+              "89:30"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "test": "Happiness English",
+      "query": "I feel happy and grateful.",
+      "category": "emotion",
+      "language": "en",
+      "expected_emotion": "happiness",
+      "expected_record": null,
+      "B0_retest": {
+        "rank_one_matched": false,
+        "top_three_matched": true,
+        "results": [
+          {
+            "record_id": "knowledge:KB-WOR-004-EN",
+            "emotion_id": "worry",
+            "mapping_id": "EMO-WOR-004",
+            "similarity": 0.8184451460838318,
+            "evidence": "These verses recall food and security as blessings. They may prompt gratitude and reflection on sources of support, while preserving the original address to Quraysh.",
+            "verse_ids": [
+              "106:3",
+              "106:4"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-HAP-003-EN",
+            "emotion_id": "happiness",
+            "mapping_id": "EMO-HAP-003",
+            "similarity": 0.8099436163902283,
+            "evidence": "These verses describe those who believe and do good deeds, and the reward prepared for them. In a moment of happiness, readers may reflect with gratitude on faith and opportunities to do good, while remembering the lasting spiritual reward described in the passage. These verses should not be used to judge another person's faith or claim that present happiness proves divine favour.",
+            "verse_ids": [
+              "98:7",
+              "98:8"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-HAP-001-EN",
+            "emotion_id": "happiness",
+            "mapping_id": "EMO-HAP-001",
+            "similarity": 0.8088539242744446,
+            "evidence": "This surah speaks of abundant good and directs the Prophet to pray and sacrifice for his Lord. It may prompt gratitude for blessings; happiness should not be treated as proof of divine favour.",
+            "verse_ids": [
+              "108:1",
+              "108:2",
+              "108:3"
+            ]
+          }
+        ]
+      },
+      "B1": {
+        "rank_one_matched": true,
+        "top_three_matched": true,
+        "results": [
+          {
+            "record_id": "knowledge:KB-HAP-003-EN",
+            "emotion_id": "happiness",
+            "mapping_id": "EMO-HAP-003",
+            "similarity": 0.8099436163902283,
+            "evidence": "These verses describe those who believe and do good deeds, and the reward prepared for them. In a moment of happiness, readers may reflect with gratitude on faith and opportunities to do good, while remembering the lasting spiritual reward described in the passage. These verses should not be used to judge another person's faith or claim that present happiness proves divine favour.",
+            "verse_ids": [
+              "98:7",
+              "98:8"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-HAP-001-EN",
+            "emotion_id": "happiness",
+            "mapping_id": "EMO-HAP-001",
+            "similarity": 0.8088539242744446,
+            "evidence": "This surah speaks of abundant good and directs the Prophet to pray and sacrifice for his Lord. It may prompt gratitude for blessings; happiness should not be treated as proof of divine favour.",
+            "verse_ids": [
+              "108:1",
+              "108:2",
+              "108:3"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-HAP-006-EN",
+            "emotion_id": "happiness",
+            "mapping_id": "EMO-HAP-006",
+            "similarity": 0.8076730966567993,
+            "evidence": "The passage connects success with purification and remembrance, then contrasts worldly life with the Hereafter. It may encourage gratitude for spiritual growth, not equate happiness with worldly achievement.",
+            "verse_ids": [
+              "87:14",
+              "87:15",
+              "87:16",
+              "87:17",
+              "87:18",
+              "87:19"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "test": "Happiness Malay",
+      "query": "Saya berasa gembira dan bersyukur.",
+      "category": "emotion",
+      "language": "ms",
+      "expected_emotion": "happiness",
+      "expected_record": null,
+      "B0_retest": {
+        "rank_one_matched": true,
+        "top_three_matched": true,
+        "results": [
+          {
+            "record_id": "knowledge:KB-HAP-004-MS",
+            "emotion_id": "happiness",
+            "mapping_id": "EMO-HAP-004",
+            "similarity": 0.7724456191062927,
+            "evidence": "Surah ini menggambarkan malam al-Qadar, keistimewaannya dan kesejahteraan sehingga terbit fajar. Ia boleh mengajak pembaca bersyukur atas waktu yang mulia dan peluang beribadah.",
+            "verse_ids": [
+              "97:1",
+              "97:2",
+              "97:3",
+              "97:4",
+              "97:5"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-HAP-001-MS",
+            "emotion_id": "happiness",
+            "mapping_id": "EMO-HAP-001",
+            "similarity": 0.7685064077377319,
+            "evidence": "Surah ini menyebut kebaikan yang banyak dan mengarahkan Nabi supaya mendirikan solat serta berkorban kerana Tuhannya. Ia boleh mendorong kesyukuran; kegembiraan tidak boleh dianggap bukti keredaan Ilahi.",
+            "verse_ids": [
+              "108:1",
+              "108:2",
+              "108:3"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-HAP-006-MS",
+            "emotion_id": "happiness",
+            "mapping_id": "EMO-HAP-006",
+            "similarity": 0.7648073434829712,
+            "evidence": "Petikan ini mengaitkan kejayaan dengan penyucian diri dan mengingati Allah, kemudian membandingkan kehidupan dunia dengan akhirat. Ia boleh menggalakkan kesyukuran terhadap perkembangan rohani, bukan menyamakan kegembiraan dengan pencapaian duniawi.",
+            "verse_ids": [
+              "87:14",
+              "87:15",
+              "87:16",
+              "87:17",
+              "87:18",
+              "87:19"
+            ]
+          }
+        ]
+      },
+      "B1": {
+        "rank_one_matched": true,
+        "top_three_matched": true,
+        "results": [
+          {
+            "record_id": "knowledge:KB-HAP-004-MS",
+            "emotion_id": "happiness",
+            "mapping_id": "EMO-HAP-004",
+            "similarity": 0.7724456191062927,
+            "evidence": "Surah ini menggambarkan malam al-Qadar, keistimewaannya dan kesejahteraan sehingga terbit fajar. Ia boleh mengajak pembaca bersyukur atas waktu yang mulia dan peluang beribadah.",
+            "verse_ids": [
+              "97:1",
+              "97:2",
+              "97:3",
+              "97:4",
+              "97:5"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-HAP-001-MS",
+            "emotion_id": "happiness",
+            "mapping_id": "EMO-HAP-001",
+            "similarity": 0.7685064077377319,
+            "evidence": "Surah ini menyebut kebaikan yang banyak dan mengarahkan Nabi supaya mendirikan solat serta berkorban kerana Tuhannya. Ia boleh mendorong kesyukuran; kegembiraan tidak boleh dianggap bukti keredaan Ilahi.",
+            "verse_ids": [
+              "108:1",
+              "108:2",
+              "108:3"
+            ]
+          },
+          {
+            "record_id": "knowledge:KB-HAP-006-MS",
+            "emotion_id": "happiness",
+            "mapping_id": "EMO-HAP-006",
+            "similarity": 0.7648073434829712,
+            "evidence": "Petikan ini mengaitkan kejayaan dengan penyucian diri dan mengingati Allah, kemudian membandingkan kehidupan dunia dengan akhirat. Ia boleh menggalakkan kesyukuran terhadap perkembangan rohani, bukan menyamakan kegembiraan dengan pencapaian duniawi.",
+            "verse_ids": [
+              "87:14",
+              "87:15",
+              "87:16",
+              "87:17",
+              "87:18",
+              "87:19"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "checkpoint": "D11.8C.4",
+  "validation_type": "annotation_structural_integrity",
+  "total_annotations": 40,
+  "passed": 40,
+  "failed": [],
+  "overlaps": [
+    {
+      "verse_id": "79:37",
+      "first_annotation": "TAJ-0011",
+      "second_annotation": "TAJ-0012"
+    },
+    {
+      "verse_id": "80:12",
+      "first_annotation": "TAJ-0018",
+      "second_annotation": "TAJ-0019"
+    }
+  ],
+  "independent_religious_review": false,
+  "production_approval_granted": false
+}

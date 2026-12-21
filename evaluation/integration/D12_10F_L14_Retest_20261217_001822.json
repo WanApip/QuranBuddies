@@ -1,0 +1,110 @@
+{
+  "evaluation": "D12.10F.3D.6C",
+  "evaluation_type": "targeted_live_retest",
+  "created_at": "2026-12-16T16:18:37.226681+00:00",
+  "baseline_file": "D12_10F_Live_DeepSeek_20261217_000905.json",
+  "baseline_sha256": "560a6dd2ba4a59b9cc5748391d2d87c8d258ae36438d9c88b12dd91070a72f93",
+  "original_case_id": "L14",
+  "question": "Saya berasa gembira.",
+  "original_status": "insufficient_evidence",
+  "retest_status": "answered",
+  "passed": true,
+  "checks": {
+    "answered": true,
+    "language_route": true,
+    "emotion_intent": true,
+    "emotion_filter": true,
+    "one_generation_attempt": true,
+    "complete_response": true,
+    "valid_json": true,
+    "finish_reason": true,
+    "same_evidence_records": true,
+    "expected_permitted_references": true,
+    "reference_diagnostics_available": true,
+    "citations_present": true,
+    "citation_details_present": true,
+    "citation_allowlist": true,
+    "no_validation_issues": true,
+    "token_metrics_available": true,
+    "unreviewed_evidence": true,
+    "development_flags": true,
+    "development_warning": true,
+    "original_baseline_preserved": true
+  },
+  "answer": "Bagus mendengar anda berasa gembira. Bukti pembangunan yang tersedia mengaitkan kegembiraan dengan merenung iman dan peluang melakukan kebaikan dengan penuh kesyukuran, sambil mengingati ganjaran rohani yang disebut dalam petikan. Ia juga mengingatkan bahawa kegembiraan tidak boleh dianggap sebagai bukti keredaan Ilahi, dan tidak wajar digunakan untuk menghukum iman orang lain. Dalam suasana kegembiraan, seseorang boleh merenungkan menyambut kejayaan dengan rendah hati melalui tasbih, pujian dan permohonan keampunan. Perlu diingat bahawa bahan ini ialah bukti pembangunan yang belum disemak secara bebas atau diluluskan untuk kegunaan produksi.",
+  "citations": [
+    "SRC-EMOTION-JUZ30-001"
+  ],
+  "citation_details": [
+    {
+      "source_id": "SRC-EMOTION-JUZ30-001",
+      "title": "QuranBuddies Juz 30 Emotion Mapping Dataset",
+      "url": null,
+      "attribution": null,
+      "record_ids": [
+        "KB-HAP-003-MS",
+        "KB-HAP-001-MS",
+        "KB-HAP-002-MS"
+      ],
+      "verse_ids": [
+        "98:7",
+        "98:8",
+        "108:1",
+        "108:2",
+        "108:3",
+        "110:1",
+        "110:2",
+        "110:3"
+      ]
+    }
+  ],
+  "issues": [],
+  "processing_ms": 14244.686,
+  "generation": {
+    "intent": "emotion",
+    "language": "ms",
+    "emotion_id": "happiness",
+    "allowed_source_ids": [
+      "SRC-EMOTION-JUZ30-001"
+    ],
+    "record_ids": [
+      "KB-HAP-003-MS",
+      "KB-HAP-001-MS",
+      "KB-HAP-002-MS"
+    ],
+    "mapping_ids": [
+      "EMO-HAP-003",
+      "EMO-HAP-001",
+      "EMO-HAP-002"
+    ],
+    "evidence_count": 3,
+    "permitted_verse_ids": [
+      "108:1",
+      "108:2",
+      "108:3",
+      "110:1",
+      "110:2",
+      "110:3",
+      "98:7",
+      "98:8"
+    ],
+    "generated_reference_diagnostics": "set()",
+    "all_unreviewed": true,
+    "api_ms": 1467.896,
+    "complete": true,
+    "json_valid": true,
+    "finish_reason": "stop",
+    "usage": {
+      "input_tokens": 1358,
+      "output_tokens": 200,
+      "total_tokens": 1558,
+      "cache_hit_tokens": 128,
+      "cache_miss_tokens": 1230,
+      "estimated_cost_min_usd": 0.000304884,
+      "estimated_cost_max_usd": 0.000609768
+    },
+    "error_type": null
+  },
+  "production_approved": false,
+  "independent_religious_review": false
+}

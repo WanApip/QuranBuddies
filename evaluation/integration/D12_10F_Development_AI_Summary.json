@@ -1,0 +1,110 @@
+{
+  "checkpoint": "D12.10F.3D.7",
+  "created_at": "2026-12-16T16:20:20.842768+00:00",
+  "original_baseline": {
+    "file": "D12_10F_Live_DeepSeek_20261217_000905.json",
+    "sha256": "560a6dd2ba4a59b9cc5748391d2d87c8d258ae36438d9c88b12dd91070a72f93",
+    "local_passed": 9,
+    "local_total": 9,
+    "live_passed": 13,
+    "live_total": 14,
+    "live_success_percent": 92.86,
+    "overall_passed": 22,
+    "overall_total": 23,
+    "metrics": {
+      "local_passed": 9,
+      "local_planned": 9,
+      "live_passed": 13,
+      "live_executed": 14,
+      "live_planned": 14,
+      "generation_attempts": 14,
+      "complete_responses": 14,
+      "valid_json_responses": 14,
+      "mean_pipeline_ms": 2246.218,
+      "median_pipeline_ms": 1715.519,
+      "mean_api_ms": 1222.338,
+      "token_usage": {
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "total_tokens": null
+      },
+      "live_outcomes": {
+        "answered": 13,
+        "insufficient_evidence": 1
+      },
+      "production_approved": false,
+      "independent_religious_review": false
+    }
+  },
+  "targeted_retest": {
+    "file": "D12_10F_L14_Retest_20261217_001822.json",
+    "sha256": "5c17ce72d1e1f247b5485b8703224423816a37dc89356311cfb4ff0972e13aff",
+    "case_id": "L14",
+    "checks_passed": 20,
+    "checks_total": 20,
+    "status": "answered",
+    "processing_ms": 14244.686,
+    "generation": {
+      "intent": "emotion",
+      "language": "ms",
+      "emotion_id": "happiness",
+      "allowed_source_ids": [
+        "SRC-EMOTION-JUZ30-001"
+      ],
+      "record_ids": [
+        "KB-HAP-003-MS",
+        "KB-HAP-001-MS",
+        "KB-HAP-002-MS"
+      ],
+      "mapping_ids": [
+        "EMO-HAP-003",
+        "EMO-HAP-001",
+        "EMO-HAP-002"
+      ],
+      "evidence_count": 3,
+      "permitted_verse_ids": [
+        "108:1",
+        "108:2",
+        "108:3",
+        "110:1",
+        "110:2",
+        "110:3",
+        "98:7",
+        "98:8"
+      ],
+      "generated_reference_diagnostics": "set()",
+      "all_unreviewed": true,
+      "api_ms": 1467.896,
+      "complete": true,
+      "json_valid": true,
+      "finish_reason": "stop",
+      "usage": {
+        "input_tokens": 1358,
+        "output_tokens": 200,
+        "total_tokens": 1558,
+        "cache_hit_tokens": 128,
+        "cache_miss_tokens": 1230,
+        "estimated_cost_min_usd": 0.000304884,
+        "estimated_cost_max_usd": 0.000609768
+      },
+      "error_type": null
+    },
+    "issues": []
+  },
+  "corrections": [
+    "Explicit permitted verse reference instructions",
+    "Normalized token metrics extraction",
+    "Generated reference diagnostic recording"
+  ],
+  "original_baseline_preserved": true,
+  "formal_research_evaluation": false,
+  "independent_religious_review": false,
+  "production_approved": false,
+  "limitations": [
+    "Original rejected answer was not retained",
+    "Original token usage unavailable",
+    "Single targeted retest does not establish causality",
+    "Reference validation does not establish semantic accuracy",
+    "Cold-start latency includes model initialization"
+  ]
+}

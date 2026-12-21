@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="QuranBuddies - Interactive Juz 30 Learning Companion">
+
+    <title>QuranBuddies | Juz Amma Learning Companion</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/tajwid.css">
+    <link rel="stylesheet" href="css/stories.css">
+    <link rel="stylesheet" href="css/feelings.css">
+    <link rel="stylesheet" href="css/translation.css">
+    <link rel="stylesheet" href="css/search.css">
+    <link rel="icon" href="data:,">
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER AND NAVIGATION
+    ========================== -->
+
+    <header class="site-header">
+
+        <a href="index.html" class="brand">
+            QuranBuddies
+        </a>
+
+        <nav class="main-nav" aria-label="Main navigation">
+
+            <button type="button"
+                    class="nav-link active"
+                    data-view="home"
+                    aria-current="page">
+                Home
+            </button>
+
+            <button type="button"
+                    class="nav-link"
+                    data-view="read">
+                Read
+            </button>
+
+            <button type="button"
+                    class="nav-link"
+                    data-view="tajwid">
+                Tajwid
+            </button>
+
+            <button type="button"
+                    class="nav-link"
+                    data-view="stories">
+                Stories
+            </button>
+
+            <button type="button"
+                    class="nav-link"
+                    data-view="feelings">
+                Feelings
+            </button>
+
+            <button type="button"
+                    class="nav-link"
+                    data-view="translation">
+                Translation
+            </button>
+
+        </nav>
+
+    </header>
+
+    
+
+
+
+    <!-- =========================
+         MAIN PAGE LAYOUT
+    ========================== -->
+
+    <main class="page-layout">
+
+        <!-- LEFT CONTENT AREA -->
+
+        <section id="main-content" class="main-content">
+
+            <!-- HERO SECTION -->
+
+            <section class="hero">
+
+                <p class="eyebrow">
+                    JUZ AMMA &middot; 37 SURAHS
+                </p>
+
+                <h1>
+                    Pick a surah.<br>
+                    Learn it with a buddy.
+                </h1>
+
+                <p class="hero-description">
+                    Tajwid, stories, feelings and translation,
+                    all in Juz 30.
+                </p>
+
+            </section>
+
+
+            <!-- =========================
+                 FEATURED SURAH CARDS
+            ========================== -->
+
+            <section class="surah-section"
+                     aria-label="Featured Surahs">
+
+                <div class="surah-grid" id="surah-grid">
+
+                    <!-- Surah An-Naba -->
+
+                    <button type="button"
+                            class="surah-card"
+                            data-surah="78">
+
+                        <span class="surah-number">78</span>
+
+                        <span class="surah-arabic"
+                              lang="ar" dir="rtl">
+                            النبأ
+                        </span>
+
+                        <span class="surah-name">
+                            An-Naba'
+                        </span>
+
+                    </button>
+
+
+                    <!-- Surah Ad-Duha -->
+
+                    <button type="button"
+                            class="surah-card"
+                            data-surah="93">
+
+                        <span class="surah-number">93</span>
+
+                        <span class="surah-arabic"
+                              lang="ar" dir="rtl">
+                            الضحى
+                        </span>
+
+                        <span class="surah-name">
+                            Ad-Duha
+                        </span>
+
+                    </button>
+
+
+                    <!-- Surah Ash-Sharh -->
+
+                    <button type="button"
+                            class="surah-card"
+                            data-surah="94">
+
+                        <span class="surah-number">94</span>
+
+                        <span class="surah-arabic"
+                              lang="ar" dir="rtl">
+                            الشرح
+                        </span>
+
+                        <span class="surah-name">
+                            Ash-Sharh
+                        </span>
+
+                    </button>
+
+
+                    <!-- Surah Al-Ikhlas -->
+
+                    <button type="button"
+                            class="surah-card"
+                            data-surah="112">
+
+                        <span class="surah-number">112</span>
+
+                        <span class="surah-arabic"
+                              lang="ar" dir="rtl">
+                            الإخلاص
+                        </span>
+
+                        <span class="surah-name">
+                            Al-Ikhlas
+                        </span>
+
+                    </button>
+
+
+                    <!-- Surah Al-Falaq -->
+
+                    <button type="button"
+                            class="surah-card"
+                            data-surah="113">
+
+                        <span class="surah-number">113</span>
+
+                        <span class="surah-arabic"
+                              lang="ar" dir="rtl">
+                            الفلق
+                        </span>
+
+                        <span class="surah-name">
+                            Al-Falaq
+                        </span>
+
+                    </button>
+
+
+                    <!-- Surah An-Nas -->
+
+                    <button type="button"
+                            class="surah-card"
+                            data-surah="114">
+
+                        <span class="surah-number">114</span>
+
+                        <span class="surah-arabic"
+                              lang="ar" dir="rtl">
+                            الناس
+                        </span>
+
+                        <span class="surah-name">
+                            An-Nas
+                        </span>
+
+                    </button>
+
+
+                    <!-- View all Surahs -->
+
+                    <button type="button"
+                            class="surah-card view-all-card"
+                            id="view-all-btn">
+
+                        View all 37 &rarr;
+
+                    </button>
+
+                </div>
+
+            </section>
+
+        </section>
+
+
+        <!-- =========================
+             RIGHT SIDE: BUDDY CHATBOT
+        ========================== -->
+
+        <aside class="buddy-panel"
+               id="buddy-panel"
+               aria-label="Buddy chatbot">
+
+            <!-- Chatbot Header -->
+
+            <div class="buddy-header">
+
+                <h2>Buddy</h2>
+
+                <span class="buddy-status"
+                      id="buddy-status">
+                    API mode
+                </span>
+
+            </div>
+
+
+            <!-- Context Bar -->
+
+            <div class="buddy-context"
+                 id="buddy-context"
+                 hidden>
+            </div>
+
+
+            <!-- Chat Messages -->
+
+            <div class="buddy-messages"
+                 id="messages"
+                 role="log"
+                 aria-live="polite">
+
+                <div class="message bot-message">Salam! How are you feeling today?</div>
+
+
+                <!-- Quick Reply Buttons -->
+
+                <div class="quick-replies">
+
+                    <button type="button"
+                            class="quick-reply"
+                            data-prompt="I feel worried.">
+                        Worried
+                    </button>
+
+                    <button type="button"
+                            class="quick-reply"
+                            data-prompt="I feel grateful.">
+                        Grateful
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Loading Indicator -->
+
+            <div id="loading-indicator"
+                 class="loading-indicator"
+                 role="status"
+                 hidden>
+
+                Buddy is preparing your answer...
+
+            </div>
+
+
+            <!-- Chat Input Form -->
+
+            <form id="chat-form" class="chat-form">
+
+                <label for="message-input"
+                       class="sr-only">
+                    Your message
+                </label>
+
+                <input type="text"
+                       id="message-input"
+                       class="message-input"
+                       placeholder="Type a message..."
+                       autocomplete="off"
+                       maxlength="1000"
+                       required>
+
+                <button type="submit"
+                        id="send-btn"
+                        class="send-btn"
+                        aria-label="Send message"
+                        disabled>
+
+                    &#10148;
+
+                </button>
+
+            </form>
+
+        </aside>
+
+    </main>
+
+
+    <!-- =========================
+         JAVASCRIPT FILES
+    ========================== -->
+
+    <script src="js/api.js?v=original-fix-1"></script>
+    <script src="js/reader.js?v=original-fix-1"></script>
+    <script src="js/tajweed.js?v=original-fix-1"></script>
+    <script src="js/stories.js?v=original-fix-1"></script>
+    <script src="js/feelings.js?v=original-fix-1"></script>
+    <script src="js/translation.js?v=original-fix-1"></script>
+    <script src="js/app.js?v=original-fix-1"></script>
+
+</body>
+
+</html>

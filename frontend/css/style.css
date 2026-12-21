@@ -1,0 +1,1391 @@
+
+/* ========================================
+   1. ROOT COLOURS AND DESIGN VARIABLES
+======================================== */
+
+:root {
+    --background: #101c2c;
+    --card-background: #18293b;
+    --card-hover: #20364c;
+    --border-color: #223449;
+
+    --gold: #e5b859;
+    --gold-hover: #f1cb78;
+
+    --text-primary: #f1f5fa;
+    --text-secondary: #aab8c8;
+
+    --chat-background: #f1f4f9;
+    --chat-white: #ffffff;
+    --chat-text: #152235;
+    --chat-border: #d6dce5;
+    --quick-reply: #dfe6ef;
+
+    --font-main: "Segoe UI", Arial, sans-serif;
+    --font-arabic: "Amiri", "Traditional Arabic",
+                   "Noto Naskh Arabic", serif;
+}
+
+
+/* ========================================
+   2. GLOBAL RESET
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--background);
+    color: var(--text-primary);
+    font-family: var(--font-main);
+    line-height: 1.5;
+}
+
+button,
+input,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: not-allowed;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 4px;
+}
+
+
+/* ========================================
+   3. HEADER AND NAVIGATION
+======================================== */
+
+.site-header {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 30px 4%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.brand {
+    font-size: 24px;
+    font-weight: 750;
+    letter-spacing: -0.8px;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-link {
+    position: relative;
+
+    border: none;
+    background: transparent;
+
+    color: var(--text-secondary);
+    font-size: 14px;
+
+    padding: 8px 0;
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+    color: var(--gold);
+}
+
+.nav-link.active {
+    color: var(--gold);
+    font-weight: 600;
+}
+
+.nav-link.active::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    height: 2px;
+    background-color: var(--gold);
+}
+
+
+/* ========================================
+   4. MAIN PAGE LAYOUT
+======================================== */
+
+.page-layout {
+    max-width: 1600px;
+    min-height: calc(100vh - 100px);
+
+    margin: 0 auto;
+    padding: 20px 4% 36px;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(260px, 320px);
+
+    gap: clamp(30px, 6vw, 90px);
+    align-items: start;
+}
+
+.main-content {
+    min-width: 0;
+}
+
+
+/* ========================================
+   5. HERO SECTION
+======================================== */
+
+.hero {
+    margin-bottom: 32px;
+}
+
+.eyebrow {
+    color: var(--gold);
+
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: clamp(34px, 4.3vw, 64px);
+    font-weight: 750;
+    line-height: 1.12;
+    letter-spacing: -1.8px;
+
+    margin-bottom: 16px;
+}
+
+.hero-description {
+    color: var(--text-secondary);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+
+/* ========================================
+   6. SURAH GRID
+======================================== */
+
+.surah-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 14px;
+}
+
+.surah-card {
+    min-width: 0;
+    min-height: 155px;
+
+    padding: 16px 18px;
+
+    background-color: var(--card-background);
+
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+
+    color: var(--text-primary);
+    text-align: left;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    transition:
+        background-color 0.2s ease,
+        transform 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.surah-card:hover {
+    background-color: var(--card-hover);
+    border-color: var(--gold);
+    transform: translateY(-4px);
+}
+
+.surah-number {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--gold);
+}
+
+.surah-arabic {
+    display: block;
+
+    font-family: var(--font-arabic);
+    font-size: clamp(26px, 3vw, 38px);
+    font-weight: 400;
+    line-height: 1.8;
+
+    text-align: right;
+    direction: rtl;
+}
+
+.surah-name {
+    font-size: 16px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.view-all-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    color: var(--gold);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+
+/* ========================================
+   7. FEATURE BUTTONS
+======================================== */
+
+.feature-buttons {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.feature-btn {
+    background-color: var(--card-background);
+    color: var(--text-primary);
+
+    border: 1px solid var(--border-color);
+    border-radius: 30px;
+
+    padding: 12px 18px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.feature-btn:hover {
+    background-color: var(--card-hover);
+}
+
+.feature-btn.active {
+    background-color: var(--gold);
+    border-color: var(--gold);
+    color: var(--background);
+}
+
+.feature-btn.active:hover {
+    background-color: var(--gold-hover);
+}
+
+
+/* ========================================
+   8. BUDDY CHATBOT PANEL
+======================================== */
+
+.buddy-panel {
+    width: 100%;
+
+    height: clamp(400px, 50vh, 500px);
+
+    align-self: end;
+
+    background-color: var(--chat-background);
+    color: var(--chat-text);
+
+    border-radius: 24px;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+
+    box-shadow:
+        0 12px 35px rgba(0, 0, 0, 0.15);
+}
+
+
+/* ========================================
+   9. CHATBOT HEADER
+======================================== */
+
+.buddy-header {
+    background-color: var(--gold);
+    color: var(--chat-text);
+
+    padding: 15px 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.buddy-header h2 {
+    font-size: 19px;
+    font-weight: 750;
+}
+
+.buddy-status {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.buddy-context {
+    background-color: var(--quick-reply);
+
+    padding: 10px 14px;
+
+    font-size: 12px;
+    color: var(--chat-text);
+}
+
+
+/* ========================================
+   10. CHAT MESSAGES
+======================================== */
+
+.buddy-messages {
+    flex: 1;
+    min-height: 0;
+
+    padding: 16px 12px;
+
+    overflow-y: auto;
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.message {
+    max-width: 92%;
+
+    padding: 10px 13px;
+
+    font-size: 13px;
+    line-height: 1.6;
+
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+.bot-message {
+    align-self: flex-start;
+
+    background-color: var(--chat-white);
+    color: var(--chat-text);
+
+    border-radius: 16px 16px 16px 5px;
+}
+
+.user-message {
+    align-self: flex-end;
+
+    background-color: var(--background);
+    color: var(--text-primary);
+
+    border-radius: 16px 16px 5px 16px;
+}
+
+
+/* ========================================
+   11. QUICK REPLY BUTTONS
+======================================== */
+
+.quick-replies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.quick-reply {
+    background-color: var(--quick-reply);
+    color: var(--chat-text);
+
+    padding: 7px 12px;
+
+    border: none;
+    border-radius: 20px;
+
+    font-size: 12px;
+
+    transition: background-color 0.2s ease;
+}
+
+.quick-reply:hover {
+    background-color: var(--gold);
+}
+
+
+/* ========================================
+   12. LOADING INDICATOR
+======================================== */
+
+.loading-indicator {
+    padding: 10px 14px;
+
+    font-size: 12px;
+    color: #536276;
+}
+
+
+/* ========================================
+   13. CHAT INPUT
+======================================== */
+
+.chat-form {
+    padding: 12px;
+
+    border-top: 1px solid var(--chat-border);
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.message-input {
+    flex: 1;
+    min-width: 0;
+
+    height: 43px;
+
+    padding: 10px 14px;
+
+    border: 1px solid var(--chat-border);
+    border-radius: 25px;
+
+    background-color: var(--chat-white);
+    color: var(--chat-text);
+
+    font-size: 13px;
+}
+
+.message-input::placeholder {
+    color: #737e8b;
+}
+
+.message-input:focus {
+    outline: 2px solid var(--gold);
+    outline-offset: 0;
+}
+
+.send-btn {
+    flex-shrink: 0;
+
+    width: 43px;
+    height: 43px;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: var(--background);
+    color: var(--gold);
+
+    font-size: 21px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: background-color 0.2s ease;
+}
+
+.send-btn:hover:not(:disabled) {
+    background-color: var(--card-hover);
+}
+
+.send-btn:disabled {
+    opacity: 0.65;
+}
+
+
+/* ========================================
+   14. ACCESSIBILITY
+======================================== */
+
+.sr-only {
+    position: absolute;
+
+    width: 1px;
+    height: 1px;
+
+    padding: 0;
+    margin: -1px;
+
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+
+    white-space: nowrap;
+    border: 0;
+}
+
+
+/* ========================================
+   15. TABLET RESPONSIVENESS
+======================================== */
+
+@media (max-width: 1100px) {
+
+    .page-layout {
+        grid-template-columns:
+            minmax(0, 1fr) 270px;
+
+        gap: 30px;
+    }
+
+    .surah-grid {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+    }
+
+    .surah-card {
+        min-height: 140px;
+        padding: 14px;
+    }
+
+    .main-nav {
+        gap: 18px;
+    }
+
+}
+
+
+/* ========================================
+   16. MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 768px) {
+
+    .site-header {
+        flex-direction: column;
+        align-items: flex-start;
+
+        padding: 22px 5%;
+        gap: 15px;
+    }
+
+    .main-nav {
+        width: 100%;
+        gap: 18px;
+
+        overflow-x: auto;
+        padding-bottom: 5px;
+    }
+
+    .nav-link {
+        flex-shrink: 0;
+        font-size: 13px;
+    }
+
+    .page-layout {
+        display: flex;
+        flex-direction: column;
+
+        padding: 24px 5%;
+        gap: 30px;
+    }
+
+    .main-content {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .surah-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .surah-card {
+        min-height: 140px;
+    }
+
+    .surah-arabic {
+        font-size: 34px;
+    }
+
+    .buddy-panel {
+        width: 100%;
+        max-width: 100%;
+
+        height: 450px;
+    }
+
+}
+
+
+/* ========================================
+   17. SMALL MOBILE DEVICES
+======================================== */
+
+@media (max-width: 400px) {
+
+    .brand {
+        font-size: 22px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .surah-grid {
+        gap: 10px;
+    }
+
+    .surah-card {
+        min-height: 125px;
+        padding: 12px;
+    }
+
+    .surah-name {
+        font-size: 14px;
+    }
+
+    .surah-arabic {
+        font-size: 29px;
+    }
+
+    .feature-btn {
+        font-size: 12px;
+        padding: 10px 14px;
+    }
+
+}
+
+
+/* ========================================
+   18. REDUCED MOTION ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+    }
+
+    .surah-card:hover {
+        transform: none;
+    }
+
+}
+
+
+/* ========================================
+   19. HOMEPAGE LAYOUT REFINEMENTS
+======================================== */
+
+/* Fix excessive whitespace in chat messages */
+
+.message {
+    white-space: pre-line;
+}
+
+.bot-message {
+    width: fit-content;
+    min-height: 0;
+    padding: 10px 13px;
+}
+
+
+/* Improve desktop homepage proportions */
+
+@media (min-width: 1101px) {
+
+    .site-header {
+        padding-top: 22px;
+        padding-bottom: 22px;
+    }
+
+    .page-layout {
+        min-height: calc(100vh - 80px);
+        padding-top: 12px;
+        padding-bottom: 24px;
+    }
+
+    .hero {
+        margin-bottom: 24px;
+    }
+
+    .hero h1 {
+        font-size: clamp(34px, 3.8vw, 56px);
+    }
+
+    .surah-card {
+        min-height: 135px;
+    }
+
+    .feature-buttons {
+        margin-top: 16px;
+    }
+
+    .buddy-panel {
+        height: clamp(320px, 48vh, 440px);
+    }
+
+}
+
+
+/* Prevent chat panel from extending too far
+   below the desktop viewport */
+
+@media (min-width: 1101px) and (max-height: 850px) {
+
+    .hero h1 {
+        font-size: 46px;
+    }
+
+    .hero {
+        margin-bottom: 20px;
+    }
+
+    .surah-card {
+        min-height: 120px;
+        padding: 12px 16px;
+    }
+
+    .surah-arabic {
+        font-size: 30px;
+    }
+
+    .buddy-panel {
+        height: 340px;
+    }
+
+}
+
+
+/* ========================================
+   20. SURAH NAVIGATION
+======================================== */
+
+.back-btn {
+    display: inline-flex;
+    align-items: center;
+
+    margin-bottom: 24px;
+    padding: 9px 16px;
+
+    border: 1px solid var(--border-color);
+    border-radius: 24px;
+
+    background-color: var(--card-background);
+    color: var(--gold);
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.back-btn:hover {
+    background-color: var(--card-hover);
+}
+
+
+/* ========================================
+   21. SURAH PAGE HEADING
+======================================== */
+
+.surah-page-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.surah-page-heading h1 {
+    font-size: clamp(30px, 4vw, 48px);
+    line-height: 1.2;
+}
+
+.surah-title-arabic {
+    font-family: var(--font-arabic);
+    font-size: clamp(30px, 4vw, 44px);
+    direction: rtl;
+}
+
+
+/* ========================================
+   22. SURAH LEARNING MODE TABS
+======================================== */
+
+.mode-tabs {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.mode-tab {
+    padding: 10px 18px;
+
+    border: 1px solid var(--border-color);
+    border-radius: 24px;
+
+    background-color: var(--card-background);
+    color: var(--text-primary);
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.mode-tab:hover {
+    background-color: var(--card-hover);
+}
+
+.mode-tab.active {
+    background-color: var(--gold);
+    border-color: var(--gold);
+    color: var(--background);
+}
+
+
+/* ========================================
+   23. MAIN CONTENT PANEL
+======================================== */
+
+.content-panel {
+    min-height: 220px;
+
+    padding: 28px;
+
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+
+    background-color: var(--card-background);
+}
+
+.content-panel h2 {
+    margin-bottom: 12px;
+    font-size: 23px;
+}
+
+.content-panel p {
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   25. RESPONSIVE SURAH PAGES
+======================================== */
+
+@media (max-width: 768px) {
+
+    .surah-page-heading {
+        align-items: flex-start;
+    }
+
+    .surah-page-heading h1 {
+        font-size: 32px;
+    }
+
+    .content-panel {
+        padding: 18px;
+    }
+
+    .mode-tab {
+        padding: 8px 13px;
+        font-size: 12px;
+    }
+
+    .surah-title-arabic {
+        font-size: 32px;
+    }
+
+}
+
+
+/* ========================================
+   26. FIXED CHATBOT AND INDEPENDENT
+       CONTENT SCROLLING
+======================================== */
+
+@media (min-width: 769px) {
+
+    /* Prevent the entire website from scrolling */
+
+    html,
+    body {
+        height: 100%;
+        overflow: hidden;
+    }
+
+    body {
+        height: 100dvh;
+        min-height: 0;
+
+        display: flex;
+        flex-direction: column;
+    }
+
+
+    /* Keep the header stationary */
+
+    .site-header {
+        width: 100%;
+        flex-shrink: 0;
+    }
+
+
+    /* Main layout fills remaining screen */
+
+    .page-layout {
+        width: 100%;
+        flex: 1;
+
+        height: auto;
+        min-height: 0;
+
+        overflow: hidden;
+        align-items: start;
+    }
+
+
+    /* Only the left content area scrolls */
+
+    .main-content {
+        height: 100%;
+        min-height: 0;
+
+        overflow-y: auto;
+        overflow-x: hidden;
+
+        padding-right: 14px;
+        padding-bottom: 24px;
+
+        scrollbar-width: thin;
+        scrollbar-color: #42566b transparent;
+
+        overscroll-behavior: contain;
+    }
+
+
+    /* Keep Buddy visible on the right */
+
+    .buddy-panel {
+        position: relative;
+
+        align-self: start;
+
+        width: 100%;
+        height: 100%;
+        max-height: 580px;
+        min-height: 0;
+
+        overflow: hidden;
+    }
+
+
+    /* Allow chat messages to scroll independently */
+
+    .buddy-messages {
+        flex: 1;
+        min-height: 0;
+
+        overflow-y: auto;
+
+        overscroll-behavior: contain;
+
+        scrollbar-width: thin;
+        scrollbar-color: #bcc7d4 transparent;
+    }
+
+
+    /* Keep chatbot header and input visible */
+
+    .buddy-header,
+    .buddy-context,
+    .chat-form {
+        flex-shrink: 0;
+    }
+
+}
+
+
+/* ========================================
+   27. CUSTOM CONTENT SCROLLBAR
+======================================== */
+
+.main-content::-webkit-scrollbar {
+    width: 6px;
+}
+
+.main-content::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.main-content::-webkit-scrollbar-thumb {
+    background-color: #42566b;
+    border-radius: 10px;
+}
+
+.main-content::-webkit-scrollbar-thumb:hover {
+    background-color: #e5b859;
+}
+
+
+/* ========================================
+   28. MOBILE SCROLLING
+======================================== */
+
+@media (max-width: 768px) {
+
+    html,
+    body {
+        height: auto;
+        overflow: auto;
+    }
+
+    .page-layout {
+        height: auto;
+        overflow: visible;
+    }
+
+    .main-content {
+        height: auto;
+        overflow: visible;
+        padding-right: 0;
+    }
+
+    .buddy-panel {
+        position: relative;
+        height: 450px;
+        max-height: none;
+    }
+
+}
+
+
+/* ========================================
+   29. CHATBOT RESPONSE METADATA
+======================================== */
+
+.response-metadata {
+
+    align-self: flex-start;
+
+    padding: 0 6px 6px;
+
+    color: #64748b;
+
+    font-size: 10px;
+
+    line-height: 1.5;
+
+}
+
+
+/* ========================================
+   30. CHATBOT ERROR MESSAGE
+======================================== */
+
+.error-message {
+
+    background-color: #fff1f2;
+
+    color: #9f1239;
+
+    border: 1px solid #fecdd3;
+
+}
+
+
+/* ========================================
+   31. LOADING INDICATOR ANIMATION
+======================================== */
+
+.loading-indicator:not([hidden]) {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+}
+
+.loading-indicator::before {
+
+    content: "";
+
+    width: 12px;
+    height: 12px;
+
+    border: 2px solid #d6dce5;
+
+    border-top-color: var(--gold);
+
+    border-radius: 50%;
+
+    animation: buddy-spin 0.8s linear infinite;
+
+}
+
+@keyframes buddy-spin {
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+
+/* ========================================
+   32. DISABLED CHAT CONTROLS
+======================================== */
+
+.message-input:disabled {
+
+    background-color: #e8edf3;
+
+    cursor: wait;
+
+}
+
+.quick-reply:disabled {
+
+    opacity: 0.6;
+
+    cursor: not-allowed;
+
+}
+
+
+/* ========================================
+   33. CHAT MESSAGE SPACING
+======================================== */
+
+.message {
+
+    flex-shrink: 0;
+
+    white-space: pre-wrap;
+
+}
+
+.buddy-messages {
+
+    scroll-behavior: smooth;
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .loading-indicator::before {
+
+        animation: none;
+
+    }
+
+    .buddy-messages {
+
+        scroll-behavior: auto;
+
+    }
+
+}
+
+
+
+/* 34. READER — consolidated click-to-translate styles */
+.main-content { scrollbar-gutter: stable; overflow-anchor: none; }
+.content-panel.reader-panel { position: relative; min-height: 0; padding: 24px; overflow-anchor: none; }
+.reader-toolbar { display: flex; flex-direction: column; gap: 14px; margin-bottom: 24px; }
+.reader-instruction { color: var(--text-secondary); font-size: 13px; }
+.reader-language { display: flex; flex-wrap: wrap; gap: 8px; }
+.reader-language-btn {
+    padding: 8px 16px; border: 1px solid var(--border-color);
+    border-radius: 24px; background: var(--background);
+    color: var(--text-primary); font-size: 13px; font-weight: 600;
+}
+.reader-language-btn:hover { background: var(--card-hover); }
+.reader-language-btn.active { background: var(--gold); color: var(--background); border-color: var(--gold); }
+.reader-text {
+    min-height: 0; padding-bottom: 0; direction: rtl; text-align: right;
+    font-family: var(--font-arabic); font-size: clamp(25px, 3vw, 38px);
+    line-height: 2.5; word-spacing: 3px;
+}
+.ayah-item {
+    position: relative; display: inline; max-width: 100%;
+    padding: 5px 7px; border: none; border-radius: 8px;
+    background: transparent; color: var(--text-primary);
+    font-family: var(--font-arabic); font-size: inherit; line-height: inherit;
+    text-align: right; cursor: pointer; transition: none;
+}
+.ayah-item:hover { background: rgba(229,184,89,.10); }
+.ayah-item.selected { background: rgba(229,184,89,.22); }
+.ayah-item:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.ayah-arabic { direction: rtl; font-family: var(--font-arabic); }
+.ayah-number {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 30px; height: 30px; margin: 0 7px; vertical-align: middle;
+    border: 1px solid var(--gold); border-radius: 50%; color: var(--gold);
+    font-family: var(--font-main); font-size: 13px; white-space: nowrap;
+}
+@media (hover: hover) and (pointer: fine) {
+    .ayah-item:not(.selected):hover::after {
+        content: attr(data-tooltip);
+        position: absolute; bottom: calc(100% + 6px); right: 0;
+        padding: 7px 12px; background: var(--background); color: var(--text-primary);
+        border: 1px solid #42566b; border-radius: 8px;
+        font-family: var(--font-main); font-size: 12px; font-weight: 500;
+        line-height: 1.5; white-space: nowrap; pointer-events: none; z-index: 30;
+    }
+}
+.ayah-item:not(.selected):focus-visible::after {
+    content: attr(data-tooltip);
+    position: absolute; bottom: calc(100% + 6px); right: 0;
+    padding: 7px 12px; background: var(--background); color: var(--text-primary);
+    border: 1px solid #42566b; border-radius: 8px;
+    font-family: var(--font-main); font-size: 12px; font-weight: 500;
+    line-height: 1.5; white-space: nowrap; pointer-events: none; z-index: 30;
+}
+.translation-popup {
+    position: fixed; top: 0; left: 0; right: auto; bottom: auto;
+    width: 340px; max-width: calc(100vw - 24px);
+    min-height: 0; max-height: 45vh; margin: 0; padding: 16px;
+    overflow-y: auto; overscroll-behavior: contain; overflow-wrap: anywhere;
+    direction: ltr; text-align: left;
+    background: var(--chat-background); color: var(--chat-text);
+    border: 1px solid var(--chat-border); border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.3); z-index: 100;
+}
+.translation-popup[hidden] { display: none !important; }
+.translation-popup-header { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+.translation-popup-title { margin: 0; font: 700 14px var(--font-main); color: var(--chat-text); }
+.translation-popup .translation-popup-text {
+    margin: 0; font-family: var(--font-main); font-size: 14px;
+    line-height: 1.7; color: var(--chat-text); white-space: pre-wrap;
+}
+.translation-source { display: block; margin-top: 10px; font-family: var(--font-main); font-size: 11px; line-height: 1.5; color: #64748b; }
+.translation-close {
+    flex-shrink: 0; width: 28px; height: 28px; padding: 0;
+    display: flex; align-items: center; justify-content: center;
+    border: none; border-radius: 50%; background: var(--quick-reply);
+    color: var(--background); font-size: 20px; line-height: 1; cursor: pointer;
+}
+.translation-close:hover { background: var(--gold); }
+.reader-notice {
+    margin: 16px 0; padding: 20px; background: var(--background);
+    color: var(--text-secondary); border: 1px dashed var(--border-color);
+    border-radius: 12px; font-size: 14px; line-height: 1.7;
+}
+@media (max-width: 768px) {
+    .content-panel.reader-panel { padding: 16px; }
+    .reader-text { font-size: 27px; line-height: 2.4; }
+    .ayah-number { width: 25px; height: 25px; font-size: 11px; }
+    .translation-popup { width: 300px; padding: 12px; }
+    .translation-popup-title, .translation-popup .translation-popup-text { font-size: 13px; }
+}
+
+
+/* D12.4 ? Integrated chatbot sources */
+
+.chat-sources {
+    flex-shrink: 0;
+    align-self: flex-start;
+    max-width: 95%;
+    width: 100%;
+    padding: 10px 12px;
+    background: var(--chat-white);
+    color: var(--chat-text);
+    border: 1px solid var(--chat-border);
+    border-radius: 12px;
+    font-size: 11px;
+    overflow-wrap: anywhere;
+}
+
+.chat-sources summary {
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.chat-source-entry {
+    padding: 10px 0;
+    border-top: 1px solid var(--chat-border);
+    margin-top: 8px;
+    line-height: 1.6;
+}
+
+.chat-source-entry strong {
+    display: block;
+    font-size: 12px;
+}
+
+.chat-source-entry p {
+    margin: 4px 0;
+}
+
+.chat-source-entry a {
+    display: inline-block;
+    margin-top: 6px;
+    color: #245a85;
+    text-decoration: underline;
+}
+
+.safety-message {
+    background: #fff7e6;
+    border: 1px solid #e5b859;
+    color: #152235;
+}
+
+
+

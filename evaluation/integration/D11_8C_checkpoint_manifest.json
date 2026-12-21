@@ -1,0 +1,150 @@
+{
+  "checkpoint": "D11.8C",
+  "created_at": "2026-12-16T04:02:19.135086+08:00",
+  "implementation_checkpoint": "complete",
+  "offline_regression_tests_passed": 655,
+  "arabic_verse_integrity_records": 564,
+  "tajweed_annotations_validated": 40,
+  "tajweed_provenance_matches": 40,
+  "annotated_verses": 29,
+  "tajweed_rules": 10,
+  "overlapping_annotation_pairs": 2,
+  "staging_records": 1776,
+  "verified_records": 0,
+  "production_approvals": 0,
+  "independent_religious_review": false,
+  "production_release_approved": false,
+  "frontend_highlighting_completed": false,
+  "files": [
+    {
+      "path": "ai_engine/quran_live_authorization.py",
+      "size_bytes": 4907,
+      "sha256": "0df4eb134a2b975da18dd9829998c5e1c33130cf8717408bfed7ec7e57139964"
+    },
+    {
+      "path": "ai_engine/chroma_retriever.py",
+      "size_bytes": 7868,
+      "sha256": "180ddd14b9ebc8f4b21510656aa5498398eff89738afcf84d77d6d67a4934c3b"
+    },
+    {
+      "path": "ai_engine/tajweed_integrity.py",
+      "size_bytes": 6401,
+      "sha256": "58e4aa057a2d63c06e8740111b2057fa637bf291c7ff39583ccf7b89ce2c9cde"
+    },
+    {
+      "path": "ai_engine/tajweed_authorization.py",
+      "size_bytes": 7360,
+      "sha256": "ce2b24340e1524ae22fceee9e39cc62d21b7054dd89c298b222eb87ecd4f3e39"
+    },
+    {
+      "path": "ai_engine/mysql_tajweed_service.py",
+      "size_bytes": 4122,
+      "sha256": "8170e587547cfc62d3fa8640fe34007a532ab0feac61df80bd534ba88ae1f7d2"
+    },
+    {
+      "path": "ai_engine/mysql_verse_service.py",
+      "size_bytes": 7277,
+      "sha256": "d8481534f565ab87abc1fedfd2907f6953b71735c43e7c8e859589648a672776"
+    },
+    {
+      "path": "ai_engine/production_rag.py",
+      "size_bytes": 21999,
+      "sha256": "8ecd4d155c1bc8d97b19ab02f087a1bb5943061250113ce8f579046b7b0e62d4"
+    },
+    {
+      "path": "ai_engine/prompt_builder.py",
+      "size_bytes": 9244,
+      "sha256": "26d9c91a707e3424b7f27239645e6d30a8d8fd8b0ad574c3f9acc8d11914b7a1"
+    },
+    {
+      "path": "tests/test_quran_live_authorization.py",
+      "size_bytes": 11413,
+      "sha256": "22cc60ef8cc0d3f4875ae92a472c2cb57d4b06c24b83be0bc5bd87ac2cd63375"
+    },
+    {
+      "path": "tests/test_tajweed_integrity.py",
+      "size_bytes": 7121,
+      "sha256": "0c59d682e7d92e4cb373e85ac87769a1fbb72b01eacd8c71537bc383206fa5e4"
+    },
+    {
+      "path": "tests/test_tajweed_authorization.py",
+      "size_bytes": 10254,
+      "sha256": "43b1e9fdf8e998ca76b83f91e0c37ad307c1d6ed59b0631089c0924690b48b35"
+    },
+    {
+      "path": "tests/test_exact_verse_integrity.py",
+      "size_bytes": 5855,
+      "sha256": "0377c21680381648e6c409f3df8ac1bbc258c993d8c5f35f23c0c32889a9f4c7"
+    },
+    {
+      "path": "tests/test_phase1_production_adapters.py",
+      "size_bytes": 14361,
+      "sha256": "bf8a2b8daf6fa3e487640dd83ef453ffdfa7d5c06d93e4a5e7b315bc1e08b29c"
+    },
+    {
+      "path": "tests/test_citation_traceability.py",
+      "size_bytes": 11017,
+      "sha256": "62b1903a950c2c9bc4d3d7ff88d938587b9359e389751ec62b677ae4bb2a10cd"
+    },
+    {
+      "path": "tests/test_production_evidence_authorization.py",
+      "size_bytes": 6419,
+      "sha256": "07016f06c51eef79fc7f2347f6caf5dfde1d82c7aef5669a26e7e24fca9a6f76"
+    },
+    {
+      "path": "evaluation/integration/D11_8_Quran_Authorization_Regression.txt",
+      "size_bytes": 113886,
+      "sha256": "3919592258b16fc5c81e2a961591bf6dbb6b4878efb995c36fd52ca9e4e8e899"
+    },
+    {
+      "path": "evaluation/integration/D11_8_Quran_Isolation.txt",
+      "size_bytes": 944,
+      "sha256": "57c8a59ddf240ce887c6c6b7270c552ae3537ca62bd48b33a64bb4561e407622"
+    },
+    {
+      "path": "evaluation/integration/D11_8_Tajweed_Integrity_Validation.json",
+      "size_bytes": 498,
+      "sha256": "e8132ed76c89a9eccfe980c4278e61e038dc03f319cb31a940c71d56616a5762"
+    },
+    {
+      "path": "evaluation/integration/D11_8_Tajweed_Rule_Inspection.json",
+      "size_bytes": 139678,
+      "sha256": "b850fe3e87823b0040b278f2084047c369aecf28d2ee7ef9f748878d607597dd"
+    },
+    {
+      "path": "evaluation/integration/D11_8_Tajweed_Integrity_Regression.txt",
+      "size_bytes": 121572,
+      "sha256": "8d24d764d9663384f1c5dd78656008d010778b4c96672178a5caab4fc068fcca"
+    },
+    {
+      "path": "evaluation/integration/D11_8_Tajweed_Service_Audit.txt",
+      "size_bytes": 3232,
+      "sha256": "1f950511cc93ff080478afdeeaa8f85d5aa305c9f2ff1a910adf0874a3b4299f"
+    },
+    {
+      "path": "evaluation/integration/D11_8_Tajweed_Service_Regression.txt",
+      "size_bytes": 131208,
+      "sha256": "55f635905a8bc9d04ce36cdaf03328fec1b1cd09bea24a8e83fa12282deb8f1c"
+    },
+    {
+      "path": "evaluation/integration/D11_8_Tajweed_Production_Regression.txt",
+      "size_bytes": 2494,
+      "sha256": "cacc6c6eaa60171b293a5ec4ce13265fca83327f292161cdbf90ec672dec1f0a"
+    },
+    {
+      "path": "evaluation/integration/D11_8_Exact_Verse_Isolation.txt",
+      "size_bytes": 486,
+      "sha256": "aefdc3adf30686a7ee94cb21b48b0f99eef4f3c6e3c74ecc4ee374c69ea84bb0"
+    },
+    {
+      "path": "evaluation/integration/D11_8_Exact_Verse_Regression.txt",
+      "size_bytes": 2656,
+      "sha256": "af876f3a9cbdd5e1c60625b78e0b2147393cbbc7ffde5fcaf106303390ac4545"
+    },
+    {
+      "path": "evaluation/integration/D11_8_Tajweed_Final_Audit.txt",
+      "size_bytes": 1870,
+      "sha256": "be62a1535e48bdbc893b1c4292a05338ed6ce5c1e13d03a6c536272bca23c2b3"
+    }
+  ]
+}

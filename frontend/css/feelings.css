@@ -1,0 +1,41 @@
+/* Standalone Feelings page — no global layout overrides. */
+.feelings-page { min-width: 0; padding-bottom: 12px; }
+.feelings-title { font-size: clamp(30px,3.8vw,52px); line-height:1.15; letter-spacing:-1px; margin:0 0 12px; }
+.feelings-subtitle { color:var(--text-secondary); font-size:15px; margin-bottom:20px; }
+.feeling-choices { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:16px; }
+.feeling-choice,.feeling-read,.feeling-theme { border:1px solid var(--border-color); border-radius:30px; padding:10px 16px; font-size:13px; font-weight:600; background:var(--card-background); color:var(--text-primary); }
+.feeling-choice:hover,.feeling-read:hover { background:var(--card-hover); border-color:var(--gold); }
+.feeling-choice.active { background:var(--gold); color:var(--background); border-color:var(--gold); }
+.feelings-page .reader-language { margin-bottom:20px; }
+.feeling-cards { display:grid; gap:14px; }
+.feeling-card { min-width:0; background:var(--card-background); border:1px solid var(--border-color); border-radius:20px; padding:22px; }
+.feeling-reference { color:var(--text-secondary); font-size:14px; }
+.feeling-arabic { font-family:var(--font-arabic); font-size:clamp(27px,3.4vw,42px); line-height:2; text-align:right; direction:rtl; white-space:pre-wrap; overflow-wrap:anywhere; margin:6px 0 12px; }
+.feeling-translation { color:var(--text-secondary); font-size:15px; line-height:1.7; white-space:pre-wrap; overflow-wrap:anywhere; }
+.feeling-actions { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-top:14px; }
+.feeling-theme { color:var(--gold); }
+.feeling-source { display:block; color:var(--text-secondary); font-size:11px; margin-top:12px; overflow-wrap:anywhere; }
+.feeling-disclaimer { color:var(--text-secondary); font-size:12px; line-height:1.6; margin-top:20px; }
+@media(max-width:768px){ .feeling-card{padding:16px;} .feeling-choice,.feeling-read,.feeling-theme{padding:9px 12px;font-size:12px;} .feeling-arabic{font-size:29px;} }
+
+
+/* D12.8 ? Database mapping groups */
+
+.feeling-mapping-title {
+    color: var(--gold);
+    font-size: 18px;
+    margin-bottom: 14px;
+}
+
+.feeling-verse-section {
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.feeling-reflection-title {
+    margin-top: 16px;
+    margin-bottom: 6px;
+    color: var(--gold);
+    font-size: 14px;
+}
+

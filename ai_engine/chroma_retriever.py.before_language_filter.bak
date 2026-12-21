@@ -1,0 +1,87 @@
+"""ChromaDB semantic retrieval using Afif's E5EmbeddingModel.
+
+Production retrieval defaults to the verified collection. Pending content is
+available only when allow_unverified=True is explicitly selected for testing.
+"""
+
+from __future__ import annotations
+
+from .chroma_store import (
+    ChromaStore,
+    STAGING_COLLECTION,
+    VERIFIED_COLLECTION,
+)
+
+
+class ChromaRetriever:
+    def __init__(
+        self,
+        allow_unverified: bool = False,
+        embedding_model=None,
+        store=None,
+    ):
+        self.allow_unverified = bool(allow_unverified)
+        self.collection_name = (
+            STAGING_COLLECTION if self.allow_unverified else VERIFIED_COLLECTION
+        )
+        self.store = store or ChromaStore()
+        self.collection = self.store.get_collection(self.collection_name)
+
+        if embedding_model is None:
+            from .embeddings import E5EmbeddingModel
+            embedding_model = E5EmbeddingModel(device="cpu")
+        self.embedding_model = embedding_model
+
+    def search(self, query: str, top_k: int = 3) -> list[dict]:
+        if not isinstance(query, str):
+            raise TypeError("Query must be a string.")
+        query = query.strip()
+        if not query or top_k <= 0:
+            return []
+
+        available = int(self.collection.count())
+        if available == 0:
+            return []
+
+        query_vector = self.embedding_model.encode_query(query)
+        response = self.collection.query(
+            query_embeddings=[query_vector.tolist()],
+            n_results=min(int(top_k), available),
+            include=["documents", "metadatas", "distances"],
+        )
+
+        ids = (response.get("ids") or [[]])[0]
+        documents = (response.get("documents") or [[]])[0]
+        metadatas = (response.get("metadatas") or [[]])[0]
+        distances = (response.get("distances") or [[]])[0]
+
+        results = []
+        for record_id, document, metadata, distance in zip(
+            ids, documents, metadatas, distances
+        ):
+            metadata = metadata or {}
+            # Chroma cosine distance = 1 - cosine similarity.
+            score = max(-1.0, min(1.0, 1.0 - float(distance)))
+            verse_id = metadata.get("verse_id")
+            result = {
+                "record_id": metadata.get("record_id", record_id),
+                "category": metadata.get("category", metadata.get("record_type", "")),
+                "verse_ids": [verse_id] if verse_id else [],
+                "snippet": document,
+                "language": metadata.get("language_code", ""),
+                "score": score,
+                "source_id": metadata.get("source_id", ""),
+                "verified": bool(metadata.get("verified", False)),
+                "record_type": metadata.get("record_type", ""),
+                "verse_id": verse_id,
+                "surah_no": metadata.get("surah_no"),
+                "ayah_no": metadata.get("ayah_no"),
+                "content_review_status": metadata.get("content_review_status", "pending"),
+                "scope": metadata.get("scope", "Juz 30"),
+                "translator": metadata.get("translator"),
+                "quranenc_record_id": metadata.get("quranenc_record_id"),
+                "footnotes": metadata.get("footnotes"),
+            }
+            results.append(result)
+
+        return results

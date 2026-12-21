@@ -1,0 +1,1 @@
+"""QuranBuddies backend package."""

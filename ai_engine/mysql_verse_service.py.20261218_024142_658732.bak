@@ -1,0 +1,213 @@
+"""MySQL-backed exact-verse and reviewed Tajweed evidence service.
+
+MySQL is authoritative. This service fails closed: verse and annotation content
+is returned only when the content, its source, and required parent records have
+passed the configured review checks.
+"""
+from __future__ import annotations
+
+from typing import Any
+
+from .evidence_formatter import valid_verse_id
+from .quran_live_authorization import valid_arabic_integrity
+from .tajweed_authorization import approved_flag
+
+
+
+APPROVED_STATUS = "approved"
+
+
+class MySQLVerseService:
+    def __init__(self, connection_factory=None):
+        if connection_factory is None:
+            from backend.db import get_db_connection
+            connection_factory = get_db_connection
+        self.connection_factory = connection_factory
+
+    def _fetchall(self, sql: str, params: tuple[Any, ...]):
+        connection = self.connection_factory()
+        cursor = None
+        try:
+            cursor = connection.cursor(dictionary=True)
+            cursor.execute(sql, params)
+            return cursor.fetchall()
+        finally:
+            if cursor is not None:
+                cursor.close()
+            if connection is not None and connection.is_connected():
+                connection.close()
+
+    def _fetchone(self, sql: str, params: tuple[Any, ...]):
+        connection = self.connection_factory()
+        cursor = None
+        try:
+            cursor = connection.cursor(dictionary=True)
+            cursor.execute(sql, params)
+            return cursor.fetchone()
+        finally:
+            if cursor is not None:
+                cursor.close()
+            if connection is not None and connection.is_connected():
+                connection.close()
+
+    def get_verse(self, verse_id: str) -> dict | None:
+        """Return approved verse text and only approved, source-verified translations."""
+        if not valid_verse_id(verse_id):
+            raise ValueError("verse_id must be a valid Juz 30 reference.")
+
+        verse = self._fetchone(
+            """
+            SELECT
+                v.verse_id, v.surah_no, v.ayah_no, v.arabic_text,
+                v.arabic_text_sha256, v.text_edition, v.text_version, v.scope,
+                v.content_review_status, v.verified,
+                v.arabic_source_id AS source_id,
+                s.title AS source_title, s.attribution AS source_attribution,
+                s.source_url, s.verified AS source_verified
+            FROM verses AS v
+            INNER JOIN sources AS s
+                ON s.source_id = v.arabic_source_id
+            WHERE v.verse_id = %s
+            """,
+            (verse_id,),
+        )
+        if not isinstance(verse, dict):
+            return None
+
+        if verse.get("verse_id") != verse_id:
+            return None
+
+        if not (
+            approved_flag(verse.get("verified"))
+            and verse.get("content_review_status") == APPROVED_STATUS
+            and approved_flag(verse.get("source_verified"))
+        ):
+            return None
+
+        integrity_row = dict(verse)
+
+        integrity_row["arabic_source_id"] = verse.get("source_id")
+
+        if not valid_arabic_integrity(integrity_row):
+            return None
+
+        translations = self._fetchall(
+            """
+            SELECT
+                t.language_code, t.translation_text, t.footnotes,
+                t.translator, t.quranenc_record_id, t.translation_version,
+                t.source_id, t.content_review_status, t.verified,
+                s.title AS source_title, s.attribution AS source_attribution,
+                s.source_url, s.verified AS source_verified
+            FROM translations AS t
+            INNER JOIN sources AS s
+                ON s.source_id = t.source_id
+            WHERE t.verse_id = %s
+              AND t.language_code IN ('en', 'ms')
+              AND t.verified = 1
+              AND t.content_review_status = %s
+              AND s.verified = 1
+            ORDER BY t.language_code, t.translation_id
+            """,
+            (verse_id, APPROVED_STATUS),
+        )
+
+        by_language = {}
+        for row in translations:
+            # Preserve the first source row deterministically for each language.
+            if not isinstance(row, dict):
+                continue
+
+            if row.get("language_code") not in {"en", "ms"}:
+                continue
+
+            if not approved_flag(row.get("verified")):
+                continue
+
+            if not approved_flag(row.get("source_verified")):
+                continue
+
+            if row.get("content_review_status") != APPROVED_STATUS:
+                continue
+
+            text = row.get("translation_text")
+
+            if not isinstance(text, str) or not text.strip():
+                continue
+
+            source_id = row.get("source_id")
+
+            if not isinstance(source_id, str) or not source_id.strip():
+                continue
+
+            by_language.setdefault(row["language_code"], row)
+
+        return {
+            "verse_id": verse["verse_id"],
+            "surah_no": int(verse["surah_no"]),
+            "ayah_no": int(verse["ayah_no"]),
+            "arabic_text": verse["arabic_text"],
+            "arabic_text_sha256": verse["arabic_text_sha256"],
+            "text_edition": verse["text_edition"],
+            "text_version": verse.get("text_version"),
+            "translation_en": (
+                by_language.get("en", {}).get("translation_text")
+            ),
+            "translation_ms": (
+                by_language.get("ms", {}).get("translation_text")
+            ),
+            "translations": by_language,
+            "source": {
+                "source_id": verse["source_id"],
+                "title": verse.get("source_title"),
+                "attribution": verse.get("source_attribution"),
+                "url": verse.get("source_url"),
+            },
+            "verified": True,
+            "source_verified": True,
+            "content_review_status": APPROVED_STATUS,
+        }
+
+
+    def lookup(
+        self,
+        verse_id: str,
+        language: str = "en",
+    ) -> list[dict]:
+
+        """Return currently authorized Tajweed evidence."""
+
+        from .mysql_tajweed_service import MySQLTajweedService
+
+        if not valid_verse_id(verse_id):
+            raise ValueError(
+                "verse_id must be a valid Juz 30 reference."
+            )
+
+        language = (language or "").strip().lower()
+
+        if language not in {"en", "ms"}:
+            raise ValueError(
+                "language must be en or ms."
+            )
+
+        service = MySQLTajweedService(
+            connection_factory=self.connection_factory
+        )
+
+        return service.lookup(
+            verse_id,
+            language,
+        )
+
+    def get_annotations(self, verse_id: str) -> list[dict]:
+
+        """Return currently approved highlighting annotations."""
+
+        from .mysql_tajweed_service import MySQLTajweedService
+
+        service = MySQLTajweedService(
+            connection_factory=self.connection_factory
+        )
+
+        return service.get_annotations(verse_id)

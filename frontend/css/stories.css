@@ -1,0 +1,14 @@
+/* Stories Mode — extends the existing reader and Buddy styles. */
+.story-panel { background: transparent; border: 0; padding: 0; min-height: 0; }
+.story-topics { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.story-topics .story-topic { margin: 0; text-align: left; }
+.story-language { margin-bottom: 16px; }
+.story-cards { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 14px; }
+.story-card { min-width: 0; padding: 18px; background: var(--card-background); border: 1px solid var(--border-color); border-radius: 18px; overflow-wrap: anywhere; }
+.story-card h3 { color: var(--gold); font-size: 16px; margin-bottom: 8px; }
+.story-card p { font-size: 14px; line-height: 1.65; white-space: pre-wrap; }
+.story-panel .story-source { font-size: 12px; margin-top: 12px; }
+.story-ask { margin-top: 12px; color: var(--gold); }
+.story-ask:disabled { opacity: .5; }
+@media(max-width: 900px) { .story-cards { grid-template-columns: 1fr; } }
+@media(max-width: 768px) { .story-card { padding: 14px; } }

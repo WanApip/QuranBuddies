@@ -1,0 +1,146 @@
+/* Step 11: append to style.css, or load after style.css. */
+.tajwid-panel { min-height: 0; }
+.tajwid-legend { display: flex; flex-wrap: wrap; gap: 8px; }
+.tajwid-legend-chip { padding: 6px 12px; border-radius: 20px; background: var(--background); color: var(--rule-color); font-size: 12px; }
+.tajwid-verse { display: inline; margin-inline-end: 10px; }
+.tajwid-mark { color: var(--rule-color); background: rgba(255,255,255,.06); border-bottom: 1px solid var(--rule-color); border-radius: 3px; cursor: pointer; }
+.tajwid-mark:hover, .tajwid-mark.tajwid-selected { background: rgba(229,184,89,.18); }
+.tajwid-mark:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+#tajwid-popup { position: fixed; top: 0; left: 0; bottom: auto; width: 340px; max-width: calc(100vw - 24px); max-height: 45vh; min-height: 0; margin: 0; overflow-y: auto; z-index: 100; }
+#tajwid-popup[hidden] { display: none !important; }
+.tajwid-ask { margin-top: 12px; padding: 8px 12px; background: var(--background); color: var(--gold); border: 0; border-radius: 20px; font-size: 12px; }
+.tajwid-ask:disabled { opacity: .5; }
+
+
+/* ========================================
+   TAJWID TOOLTIP — MATCH READ MODE
+======================================== */
+
+.tajwid-mark {
+
+    position: relative;
+
+    cursor: pointer;
+
+    transition: none;
+
+}
+
+/* Match Read Mode hover behaviour */
+
+@media (hover: hover) and (pointer: fine) {
+
+    .tajwid-mark:not(.tajwid-selected):hover {
+
+        background-color:
+            rgba(229, 184, 89, 0.10);
+
+    }
+
+    .tajwid-mark:not(.tajwid-selected):hover::after {
+
+        content: attr(data-tooltip);
+
+        position: absolute;
+
+        bottom: calc(100% + 6px);
+
+        right: 0;
+
+        padding: 7px 12px;
+
+        background-color: var(--background);
+
+        color: var(--text-primary);
+
+        border: 1px solid #42566b;
+
+        border-radius: 8px;
+
+        font-family: var(--font-main);
+
+        font-size: 12px;
+
+        font-weight: 500;
+
+        line-height: 1.5;
+
+        direction: ltr;
+
+        white-space: nowrap;
+
+        pointer-events: none;
+
+        box-shadow:
+            0 4px 12px rgba(0, 0, 0, 0.2);
+
+        z-index: 30;
+
+    }
+
+}
+
+/* Keyboard accessibility */
+
+.tajwid-mark:not(.tajwid-selected):focus-visible::after {
+
+    content: attr(data-tooltip);
+
+    position: absolute;
+
+    bottom: calc(100% + 6px);
+
+    right: 0;
+
+    padding: 7px 12px;
+
+    background-color: var(--background);
+
+    color: var(--text-primary);
+
+    border: 1px solid #42566b;
+
+    border-radius: 8px;
+
+    font-family: var(--font-main);
+
+    font-size: 12px;
+
+    font-weight: 500;
+
+    line-height: 1.5;
+
+    direction: ltr;
+
+    white-space: nowrap;
+
+    pointer-events: none;
+
+    z-index: 30;
+
+}
+
+/* Selected highlight */
+
+.tajwid-mark.tajwid-selected {
+
+    background-color:
+        rgba(229, 184, 89, 0.22);
+
+}
+
+
+/* D12.6 ? Overlapping reviewed annotations */
+
+.tajwid-overlap {
+    border-bottom-style: double;
+    border-bottom-width: 3px;
+}
+
+.tajwid-rule-choices {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 12px;
+}
+

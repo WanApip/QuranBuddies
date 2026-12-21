@@ -1,0 +1,195 @@
+{
+  "checkpoint": "D12.7",
+  "imported_stories": 8,
+  "story_verse_relationships": 60,
+  "surahs_tested": 37,
+  "passed": 37,
+  "unauthorized_stories_returned": 0,
+  "results": [
+    {
+      "surah_no": 78,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 79,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 80,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 81,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 82,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 83,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 84,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 85,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 86,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 87,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 88,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 89,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 90,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 91,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 92,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 93,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 94,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 95,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 96,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 97,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 98,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 99,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 100,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 101,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 102,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 103,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 104,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 105,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 106,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 107,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 108,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 109,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 110,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 111,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 112,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 113,
+      "stories_returned": 0,
+      "passed": true
+    },
+    {
+      "surah_no": 114,
+      "stories_returned": 0,
+      "passed": true
+    }
+  ]
+}

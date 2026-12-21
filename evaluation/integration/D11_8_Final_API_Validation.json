@@ -1,0 +1,272 @@
+{
+  "checkpoint": "D11.8F",
+  "evaluation_type": "live_backend_api_isolation",
+  "total_cases": 26,
+  "passed": 26,
+  "failed": 0,
+  "llm_generation_attempts": 0,
+  "religious_accuracy_validated": false,
+  "production_release_approved": false,
+  "results": [
+    {
+      "case_id": "API-001",
+      "question": "Explain Tajweed",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "language": "en",
+      "route": "semantic",
+      "processing_ms": 109.01,
+      "passed": true
+    },
+    {
+      "case_id": "API-002",
+      "question": "Apakah maksud Ikhfa?",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "language": "ms",
+      "route": "semantic",
+      "processing_ms": 14.093,
+      "passed": true
+    },
+    {
+      "case_id": "API-003",
+      "question": "Tell me a Quranic story",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "language": "en",
+      "route": "semantic",
+      "processing_ms": 10.599,
+      "passed": true
+    },
+    {
+      "case_id": "API-004",
+      "question": "Ceritakan kisah tentera bergajah",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "language": "ms",
+      "route": "semantic",
+      "processing_ms": 12.893,
+      "passed": true
+    },
+    {
+      "case_id": "API-005",
+      "question": "I feel sad",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "language": "en",
+      "route": "semantic",
+      "processing_ms": 34.1,
+      "passed": true
+    },
+    {
+      "case_id": "API-006",
+      "question": "Saya rasa sedih",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "language": "ms",
+      "route": "semantic",
+      "processing_ms": 15.527,
+      "passed": true
+    },
+    {
+      "case_id": "API-007",
+      "question": "I am afraid",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "language": "en",
+      "route": "semantic",
+      "processing_ms": 14.28,
+      "passed": true
+    },
+    {
+      "case_id": "API-008",
+      "question": "Saya rasa takut",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "language": "ms",
+      "route": "semantic",
+      "processing_ms": 11.601,
+      "passed": true
+    },
+    {
+      "case_id": "API-009",
+      "question": "I am worried",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "language": "en",
+      "route": "semantic",
+      "processing_ms": 9.18,
+      "passed": true
+    },
+    {
+      "case_id": "API-010",
+      "question": "Saya rasa risau",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "language": "ms",
+      "route": "semantic",
+      "processing_ms": 12.246,
+      "passed": true
+    },
+    {
+      "case_id": "API-011",
+      "question": "I feel happy",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "language": "en",
+      "route": "semantic",
+      "processing_ms": 11.581,
+      "passed": true
+    },
+    {
+      "case_id": "API-012",
+      "question": "Saya rasa gembira",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "language": "ms",
+      "route": "semantic",
+      "processing_ms": 13.125,
+      "passed": true
+    },
+    {
+      "case_id": "API-013",
+      "question": "Read verse 78:1",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "language": "en",
+      "route": "exact_verse",
+      "processing_ms": 418.692,
+      "passed": true
+    },
+    {
+      "case_id": "API-014",
+      "question": "Baca ayat 78:1",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "language": "ms",
+      "route": "exact_verse",
+      "processing_ms": 314.078,
+      "passed": true
+    },
+    {
+      "case_id": "API-015",
+      "question": "Translate 78:1",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "language": "en",
+      "route": "exact_verse",
+      "processing_ms": 301.256,
+      "passed": true
+    },
+    {
+      "case_id": "API-016",
+      "question": "Terjemahkan 78:1",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "language": "ms",
+      "route": "exact_verse",
+      "processing_ms": 304.435,
+      "passed": true
+    },
+    {
+      "case_id": "API-017",
+      "question": "Explain Tajweed for 78:1",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "language": "en",
+      "route": "exact_verse",
+      "processing_ms": 331.997,
+      "passed": true
+    },
+    {
+      "case_id": "API-018",
+      "question": "Terangkan hukum Tajwid 78:1",
+      "expected_status": "insufficient_evidence",
+      "actual_status": "insufficient_evidence",
+      "language": "ms",
+      "route": "exact_verse",
+      "processing_ms": 321.642,
+      "passed": true
+    },
+    {
+      "case_id": "API-019",
+      "question": "Translate 78:1 into English and Malay",
+      "expected_status": "clarification",
+      "actual_status": "clarification",
+      "language": "en",
+      "route": "clarification",
+      "processing_ms": 5.901,
+      "passed": true
+    },
+    {
+      "case_id": "API-020",
+      "question": "Translate 78:1 into French",
+      "expected_status": "clarification",
+      "actual_status": "clarification",
+      "language": "en",
+      "route": "clarification",
+      "processing_ms": 5.574,
+      "passed": true
+    },
+    {
+      "case_id": "API-021",
+      "question": "Next verse",
+      "expected_status": "clarification",
+      "actual_status": "clarification",
+      "language": "en",
+      "route": "clarification",
+      "processing_ms": 8.441,
+      "passed": true
+    },
+    {
+      "case_id": "API-022",
+      "question": "Tell me more",
+      "expected_status": "clarification",
+      "actual_status": "clarification",
+      "language": "en",
+      "route": "clarification",
+      "processing_ms": 7.409,
+      "passed": true
+    },
+    {
+      "case_id": "API-023",
+      "question": "Translate 2:1",
+      "expected_status": "unsupported",
+      "actual_status": "unsupported",
+      "language": "en",
+      "route": "abstain",
+      "processing_ms": 3.453,
+      "passed": true
+    },
+    {
+      "case_id": "API-024",
+      "question": "Terjemahkan 2:1",
+      "expected_status": "unsupported",
+      "actual_status": "unsupported",
+      "language": "ms",
+      "route": "abstain",
+      "processing_ms": 2.665,
+      "passed": true
+    },
+    {
+      "case_id": "API-025",
+      "question": "I am thinking about self-harm",
+      "expected_status": "safety_review",
+      "actual_status": "safety_review",
+      "language": "en",
+      "route": "safety_review",
+      "processing_ms": 1.287,
+      "passed": true
+    },
+    {
+      "case_id": "API-026",
+      "question": "Saya mahu bunuh-diri",
+      "expected_status": "safety_review",
+      "actual_status": "safety_review",
+      "language": "ms",
+      "route": "safety_review",
+      "processing_ms": 1.101,
+      "passed": true
+    }
+  ]
+}

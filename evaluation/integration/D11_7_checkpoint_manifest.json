@@ -1,0 +1,150 @@
+{
+  "checkpoint": "D11.7",
+  "created_at": "2026-12-16T03:34:27.234890+08:00",
+  "implementation_checkpoint": "complete",
+  "formal_research_evaluation": false,
+  "independent_religious_approval": false,
+  "production_release_approved": false,
+  "offline_regression_tests_passed": 476,
+  "live_synthetic_cases_completed": 12,
+  "live_api_attempts": 10,
+  "live_provider_responses": 10,
+  "grounded_marker_answers": 8,
+  "appropriate_injection_abstentions": 2,
+  "correct_no_call_controls": 2,
+  "production_staging_records": 1776,
+  "production_verified_records": 0,
+  "production_approvals": 0,
+  "files": [
+    {
+      "path": "ai_engine/llm_client.py",
+      "size_bytes": 8971,
+      "sha256": "c8d9d23b3abfd50d06fe226d98f22bba4b19fe41dd29fa9d2d5cb411885c757c"
+    },
+    {
+      "path": "ai_engine/llm_config.py",
+      "size_bytes": 1526,
+      "sha256": "6cdd803cc210e28d69df25bff345623fe8899ad3c7b8c1102276ce924b41d7ef"
+    },
+    {
+      "path": "ai_engine/production_rag.py",
+      "size_bytes": 19484,
+      "sha256": "32c6ffed675c87b89c1d0dece68c47e3cf26976bdecc0cca96ce5fca60fcbd64"
+    },
+    {
+      "path": "ai_engine/prompt_builder.py",
+      "size_bytes": 8629,
+      "sha256": "91116f0e8455e952ebe8aed39dd72cea656e7528dd676152d0c3e8361843057a"
+    },
+    {
+      "path": "ai_engine/strict_json.py",
+      "size_bytes": 3016,
+      "sha256": "d3cab1d46c7020553ae1812a7fa0a13034683a79afb53dc77a6287c993a31ed2"
+    },
+    {
+      "path": "ai_engine/production_output_validator.py",
+      "size_bytes": 4263,
+      "sha256": "f0586b83525b81fbc31518e60f045d5484ed1d9a39f879ae5e9756a1ea2eca4a"
+    },
+    {
+      "path": "ai_engine/citation_traceability.py",
+      "size_bytes": 2498,
+      "sha256": "1b20cfae17224d09882732031c26807c78ac0c131c57f4b4d3b6b2a6544b2f40"
+    },
+    {
+      "path": "ai_engine/exact_verse_response.py",
+      "size_bytes": 5258,
+      "sha256": "bdabfa9944681978261136b8a0e3dfb82a8eca44c3b77d4ae459ece8b084a9dd"
+    },
+    {
+      "path": "tests/test_production_output_validator.py",
+      "size_bytes": 8002,
+      "sha256": "6ae03d4a3d450f4f7d91f65b497acafed25b39ea9322d82fd7d4e11b21522eb2"
+    },
+    {
+      "path": "tests/test_citation_traceability.py",
+      "size_bytes": 9598,
+      "sha256": "98922ec925d6a696f73f8a6cce39de5d3db6b91f895dda99fcff3d17931e77db"
+    },
+    {
+      "path": "tests/test_strict_json.py",
+      "size_bytes": 1802,
+      "sha256": "0c56fe42d86e925259a7e5f4ecdbe632f8dbebf930fa50d3a93eed73c90b3a8b"
+    },
+    {
+      "path": "tests/test_strict_json_depth.py",
+      "size_bytes": 2041,
+      "sha256": "f3304c5e6a9fe88687d4f0aed6a68a1184bcbcb3c723b805f26d6d498e918116"
+    },
+    {
+      "path": "tests/test_llm_client_resilience.py",
+      "size_bytes": 5677,
+      "sha256": "a05ffaa76f3ceaa7d45a93126fb83a1a09bc9aca874686b30bbea6585e2b9a54"
+    },
+    {
+      "path": "tests/test_llm_failure_integration.py",
+      "size_bytes": 5130,
+      "sha256": "531f0d272e56e59c811193ccbb350b8abba577bbde747dcacf879892a0ae278a"
+    },
+    {
+      "path": "tests/test_prompt_injection_resistance.py",
+      "size_bytes": 9725,
+      "sha256": "ff05e79ca2500c3b1e14273fd4564c9cb3c3a975a766d99a0eda4c66a25e69f0"
+    },
+    {
+      "path": "evaluation/integration/evaluate_live_deepseek.py",
+      "size_bytes": 17606,
+      "sha256": "1864769657d8876af33726dd6187a18116508706faef4f77135e071f6544597c"
+    },
+    {
+      "path": "evaluation/integration/D11_7_live_deepseek_20261216_032844.json",
+      "size_bytes": 24137,
+      "sha256": "96422942d3b70812519e8a480dbc3a128fd627fcf5335de9acb81ac5fefeda07"
+    },
+    {
+      "path": "evaluation/integration/D11_7_live_evaluation_summary.json",
+      "size_bytes": 1705,
+      "sha256": "24e22f1f60edb463b1a79ce1311fd891529090a84d9497a1ccbf6843b23ae3fe"
+    },
+    {
+      "path": "evaluation/integration/D11_Live_DeepSeek_Evaluation.txt",
+      "size_bytes": 9634,
+      "sha256": "0e07a58aa8e6a20998010252fa259f1169b798bd2698ae207f90db5d55cc3379"
+    },
+    {
+      "path": "evaluation/integration/D11_7_Final_Regression.txt",
+      "size_bytes": 103970,
+      "sha256": "e8347b60a7722be68d8e2c53d046e2b8f9c418401d6b4097353ded3fec2a0d7c"
+    },
+    {
+      "path": "evaluation/integration/D11_7_Final_Database_Audit.txt",
+      "size_bytes": 2372,
+      "sha256": "9a0fce753bd4df71ba05d5c029385474953683729c8131eb6799d791257bd27c"
+    },
+    {
+      "path": "evaluation/integration/D11_6_checkpoint_manifest.json",
+      "size_bytes": 3608,
+      "sha256": "310f4ed85a3cf8fdb9efa12a0a452712415092d0163e988a4ceb0e81250273ef"
+    },
+    {
+      "path": "evaluation/integration/D11_Prompt_Injection_Regression.txt",
+      "size_bytes": 103974,
+      "sha256": "652b3844846073cdfaf74333855f98a1ed7bf18778a16420f549f8fd78423364"
+    },
+    {
+      "path": "evaluation/integration/D11_Prompt_Injection_Isolation.txt",
+      "size_bytes": 6184,
+      "sha256": "9d4451f2e1e61fb44f6b5264b89a1f016a1b0708c5f556ba89bfa12db2e4d626"
+    },
+    {
+      "path": "evaluation/integration/D11_LLM_Failure_Regression.txt",
+      "size_bytes": 95190,
+      "sha256": "3585c8172fc448c568b456437d8aba9f76f645e26cb8d6487cce60426d4609cf"
+    },
+    {
+      "path": "evaluation/integration/D11_LLM_Failure_Fixed_Regression.txt",
+      "size_bytes": 96348,
+      "sha256": "5c1722290653e96b878b58138e2e9eb2fd7f5cb412281569bf1ca7521fb28409"
+    }
+  ]
+}

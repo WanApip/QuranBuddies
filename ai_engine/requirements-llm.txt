@@ -1,0 +1,3 @@
+# Install only when beginning the DeepSeek integration step.
+# Version matches Afif's supplied requirements lock.
+openai==3.68.0

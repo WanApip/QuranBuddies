@@ -1,0 +1,46 @@
+/* Scoped Translation Mode styles */
+.qt-panel {padding:0;min-height:0;background:transparent;border:0;}
+.qt-instruction {font-size:13px;margin-bottom:14px;}
+.qt-controls {display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px;}
+.qt-panel .qt-notice {padding:16px;margin:12px 0;background:var(--card-background);border:1px dashed var(--border-color);border-radius:12px;font-size:13px;}
+.qt-list {display:grid;background:var(--card-background);border-radius:16px;}
+.qt-row {position:relative;display:grid;grid-template-columns:36px minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:center;width:100%;padding:18px 14px;text-align:left;color:var(--text-primary);background:transparent;border:0;border-bottom:1px solid var(--border-color);cursor:pointer;overflow-wrap:anywhere;}
+.qt-row:first-child {border-radius:16px 16px 0 0;}
+.qt-row:last-child {border-radius:0 0 16px 16px;border-bottom:0;}
+.qt-row:only-child {border-radius:16px;}
+.qt-row:hover {background:var(--card-hover);}
+.qt-row.selected {background:rgba(229,184,89,.16);box-shadow:inset 3px 0 var(--gold);}
+.qt-number {display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--background);color:var(--gold);font-size:12px;}
+.qt-arabic {font-family:var(--font-arabic);font-size:clamp(23px,2.6vw,36px);line-height:2;text-align:right;}
+.qt-translations {display:grid;gap:12px;min-width:0;}
+.qt-translation {display:grid;gap:4px;font-size:14px;line-height:1.7;}
+.qt-language-label {color:var(--gold);font-size:11px;font-weight:600;}
+.qt-source {grid-column:2/-1;color:var(--text-secondary);font-size:11px;}
+.qt-directory-title {margin-bottom:24px;font-size:clamp(26px,4vw,44px);}
+@media (hover:hover) and (pointer:fine) {
+ .qt-row:not(.selected):hover::after {content:attr(data-tooltip);position:absolute;right:12px;bottom:calc(100% + 6px);padding:7px 12px;background:#101c2c;color:#f1f5fa;border:1px solid #42566b;border-radius:8px;font:500 12px/1.5 var(--font-main);white-space:nowrap;pointer-events:none;box-shadow:0 4px 12px rgba(0,0,0,.2);z-index:30;}
+}
+.qt-row:not(.selected):focus-visible::after {content:attr(data-tooltip);position:absolute;right:12px;bottom:calc(100% + 6px);padding:7px 12px;background:#101c2c;color:#f1f5fa;border:1px solid #42566b;border-radius:8px;font:500 12px/1.5 var(--font-main);pointer-events:none;z-index:30;}
+@media(max-width:768px){.qt-row{grid-template-columns:30px minmax(0,1fr);padding:14px 10px;gap:10px;}.qt-arabic{grid-column:2;grid-row:1;}.qt-translations{grid-column:2;grid-row:2;}.qt-number{grid-column:1;grid-row:1;}.qt-source{grid-column:2;}}
+
+
+/* D12.9 - Translation attribution */
+
+.qt-translation-source {
+    display: block;
+    color: var(--text-secondary);
+    font-size: 11px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.qt-copy {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.qt-translation + .qt-translation {
+    padding-top: 10px;
+    border-top: 1px solid var(--border-color);
+}
+

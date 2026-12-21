@@ -1,0 +1,12 @@
+/* Surah directory search — scoped to the search component */
+.surah-search { margin: 0 0 18px; }
+.surah-search-field { display: flex; align-items: center; gap: 12px; padding: 10px 14px; border: 1px solid #42566b; border-radius: 14px; background: var(--card-background); color: var(--gold); }
+.surah-search-field:focus-within { border-color: var(--gold); }
+.surah-search-field svg { flex-shrink: 0; }
+#surah-search-input { flex: 1; width: 100%; min-width: 0; min-height: 32px; border: 0; background: transparent; color: var(--text-primary); font: inherit; outline: none; }
+#surah-search-input::placeholder { color: var(--text-secondary); }
+#surah-search-input::-webkit-search-cancel-button { -webkit-appearance: none; }
+#surah-search-clear { flex-shrink: 0; width: 32px; height: 32px; border: 0; border-radius: 50%; background: var(--background); color: var(--text-primary); font-size: 22px; line-height: 1; }
+#surah-search-clear:hover { color: var(--gold); }
+#surah-search-count { margin-top: 10px; color: var(--text-secondary); font-size: 13px; }
+#surah-search-empty { margin-bottom: 20px; }
